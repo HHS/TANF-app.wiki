@@ -1,5 +1,3 @@
-# Design
-
 ## Design hypotheses
 
 ## UX principles
