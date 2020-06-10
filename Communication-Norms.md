@@ -1,5 +1,3 @@
-# Communication tools and channels
-
 ## Chat
 
 ## Video Calls
