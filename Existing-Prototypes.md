@@ -1,6 +1,4 @@
-# Exisiting Prototypes
-
-## TANF APPprototype
+## TANF APP prototype
 * How was it created? 
 
 * Current state of development
