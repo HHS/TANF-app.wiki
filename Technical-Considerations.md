@@ -1,5 +1,3 @@
-# Technical Considerations
-
 ## Cloud.gov
 
 ## Login.gov
