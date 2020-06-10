@@ -1,5 +1,3 @@
-# User Research Guide
-
 * [Research Activities]()
 
 * [Open Questions]()
