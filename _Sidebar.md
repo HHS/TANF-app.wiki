@@ -5,5 +5,5 @@
 * [User Research](https://github.com/HHS/TANF-app/wiki/User-research-guide)
 * [Prototypes](https://github.com/HHS/TANF-app/wiki/Exisiting-prototypes)
 * [Acquisition](https://github.com/HHS/TANF-app/wiki/Acquisition)
-* [Technical Infrastructure](https://github.com/HHS/TANF-app/wiki/Technical-Considerations)
+* [Technical Infrastructure](https://github.com/HHS/TANF-app/wiki/Technical-considerations)
 * [Design](https://github.com/HHS/TANF-app/wiki/Design)
