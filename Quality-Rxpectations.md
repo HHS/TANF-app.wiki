@@ -1,9 +1,9 @@
 for the new TDRS system
 
-## How 18F plans on helping ACF review contractor work as we discussed 
+## 18F's role in supporting the ACF 
 
 ## Quality Assurance Surveillance Plan
 
 ## Contracting Officier Representative duties
 
-## 18F's role
+
