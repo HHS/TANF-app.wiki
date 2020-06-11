@@ -95,6 +95,10 @@ As noted above, the tools used to submit data are called different things by dif
 * Context for how a future system could describe different TANF reports, and the importance of using consistent language across tools and communications.
 * Clearly name and label future tools, screens, and reports
 
+
+***
+
+
 ### Data submitters often have years of TANF reporting experience and manage other mandated reports and data requests.
 
 We spoke to many folks who’ve managed their state, tribe, or territory’s TANF report for years—in a few cases, decades. One participant mentioned they had 25+ years of experience. 
@@ -116,6 +120,10 @@ But, some are also balancing non-data responsibilities, like administration and 
 * Not everyone has the same balance of work. This should be considered when developing role-based permissions and user types in a new app.
 * Be considerate of what else is competing for their time, and how TDRS compares to their other reporting experiences
 
+
+***
+
+
 ### Creating flat files in fTANF is a time-consuming, “moody” process, but there’s also anxiety about changing something established and well-known.
 
 Many data submitters described a time-consuming and finicky process to create flat files in fTANF, and expressed frustration with the current state.
@@ -134,6 +142,10 @@ But, data submitters also own the process for their team, and they know it well.
 * Change should be messaged carefully and be respectful of the work they’ve put into the current system. Training for the new system could consider bridges from the old tools.
 * Adds support for a piecemeal, rolling approach, and that supporting parallel systems could help build trust with data submitters. 
 
+
+***
+
+
 ### It can take multiple data sources to create a complete data submission.
 
 For the people we spoke to, TANF data reporting isn’t  directly migrating data from one system to OFA. Some data submitters described how they have to augment data from one source with data from another, and often update values manually. 
@@ -145,6 +157,10 @@ For the people we spoke to, TANF data reporting isn’t  directly migrating data
 **Project impacts**
 * Consider how manual data entry and correction will be supported in a new system.
 * For future research: can any STTs pull from just one system and get what they need to send to TDRS? Are there lessons that can be learned from those systems that we can incorporate into the new system, or share with other STTs? 
+
+
+***
+
 
 ### Getting data to OFA can be a collaborative effort between many people
 
@@ -165,6 +181,10 @@ We also saw that some teams collaborate in fTANF to create files:
 * Informs how many users we may need to allow into a new system and the permissioning of those teams
 * Users from the same locality may need to see each other’s work. 
 
+
+***
+
+
 ### Creating “a perfect file” is really hard; Data submitters have to resolve downstream data errors, meet TDRS formatting requirements, and wait a long time for feedback.
 
 Data submitters are cleaning their data on many fronts. The raw data they get is sometimes incomplete or includes downstream data quality issues that need correction.
@@ -183,6 +203,10 @@ While fTANF provides some helpful validation checks, as one participant said “
 * +1 for manual entry and editing interface. 
 * Consider what it would look like if a user provides an incomplete data file.
 * Consider ways we can provide more real-time feedback in the new system.
+
+
+***
+
 
 ### It’s hard to confirm when and what data has been transmitted, and data submitters need that information.
 
@@ -203,6 +227,10 @@ Confirmation emails are (sometimes) sent by the current system, but not consiste
 * Consider how grantees can access and view prior data submissions 
 * Information for a future confirmation message
 
+
+***
+
+
 ### Covid-19 means adapting to new processes and distractions.
 
 We asked about how Covid-19 had impacted their TANF data submission process. Some of the impacts we heard about included:
@@ -216,6 +244,10 @@ We asked about how Covid-19 had impacted their TANF data submission process. Som
 **Project impacts**
 * Context for future user research and usability testing—observation may be tough, and it’s a distracting environment.
 * Consider the guidance OFA must give to STTs during epidemic about policy-based changes to submission process and how those messages may get entangled with messages about migration to new system
+
+
+***
+
 
 ### Data submitters do a mix of importing and manual entry to build flat files, depending on the section
 
@@ -231,6 +263,10 @@ The participant shared a cheat sheet provided by their vendor on how to move dat
 * +1 to allowing manual data entry in a new system, especially for Section 3 and 4 (which are shorter and mostly aggregate data.)
 * Consider how a new system could interact with users’ own internal Excel worksheets and processes.
 
+
+***
+
+
 ### The TDRS extranet is really missed, especially how it provided a way to submit data and view past data to confirm status
 
 We heard a lot of nostalgia for the TDRS extranet, especially how it would let data submitters manually input data and also see their past submissions.
@@ -242,6 +278,7 @@ We heard a lot of nostalgia for the TDRS extranet, especially how it would let d
 **Project impacts**
 * +1 to visibility into what they are submitting and it’s status
 * Context for a future design team on what has worked for users in the past.
+
 
 ## About the prototypes
 
@@ -262,6 +299,10 @@ However, for participants who handled Sections 1 and 2 data, they expressed conc
 **Project impacts**
 * Consideration for how far we take an XLS stop-gap. Testing Sections 3 and 4 with blocked STTs seems appropriate, but Sections 1 and 2 would be a significant lift for data submitters. 
 
+
+***
+
+
 ### There were unfamiliar fields and layouts in the XLS template
 
 Fields in the header section weren’t familiar to some users, and one suggested that this data may have been prefilled in the past. As one participant with over 25+ years of experience said 
@@ -281,6 +322,10 @@ And, providing simpler labels and distinction between sections so that it is eas
 * Possible layout updates to the XLS template. Note that this would require adjustments to the converter script. 
 * Design considerations for a future UI.
 * Consider what header fields we actually need from the data submitter and which can be filled in by a default value or by OFA. For essential values, consider plain language labels to explain new concepts that are visible to data submitters. 
+
+
+***
+
 
 ### Seeing why errors happen and getting training on data rules is appreciated, but more detail is needed on where errors are happening
 
