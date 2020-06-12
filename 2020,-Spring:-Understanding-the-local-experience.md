@@ -46,17 +46,17 @@ One challenge to note is the tools and concepts in this space go by many names, 
 * **The TDRS extranet**  was a website where STTs could submit Section 3 aggregate data and Section 4 stratum reports through a web form. The TDRS extranet also allowed STTs and regional program specialists to view the data that had been accepted into the OFA system. The extranet is no longer available. 
   * Other names: “TDRS”, “the extranet”
 
-* **The flat file** refers to data formatted according to the special file format currently accepted by TDRS. This is a txt file format that is not human readable, and required data to be in a specific character order. More detail is available on the ACF website.
+* **The flat file** refers to data formatted according to the special file format currently accepted by TDRS. This is a txt file format that is not human readable, and required data to be in a specific character order. [More detail is available on the ACF website.](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header)
   * Other names: “fTANF files”, “the fTANF format”, “txt files”, “file layouts”, “transmission files”.
 
 * **fTANF.exe** is a desktop application that STTs could download to prepare flat data files that could then be exported and submitted to OFA. fTANF.exe can prepare all sections of data, and data could be entered by importing a flat file or manually inputting values. The application is no longer supported and doesn’t work on newer versions of Windows, but many STTs still use it on older machines.
   * Other names: “fTANF”, “the executables”, “the grid” 
 
-* **Data reports** refer to the type of data STTs submit to OFA. There are four types of data reports that STTs can submit. When sending universal data, STTs submit Section 1, 2, and 3 data reports based on the entire case load. When sending sampled data, states and territories submit Section 1 and 2 data reports based on sampled cases, Section 3 based on the entire case load, and Section 4 to report the stratum counts. About half of states and territories submit sampled data.
+* **Data reports** refer to the type of data STTs submit to OFA. [There are four types of data reports](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header) that STTs can submit. When sending universal data, STTs submit Section 1, 2, and 3 data reports based on the entire case load. When sending sampled data, states and territories submit Section 1 and 2 data reports based on sampled cases, Section 3 based on the entire case load, and Section 4 to report the stratum counts. About half of states and territories submit sampled data.
   * Other names: OFA staff typically refer to specific data reports by their section number (Section 1, Section 3), while some STTs often use other terms (Disagg, actives, negatives).
 
 # What we learned
-Raw notes from interviews were synthesized in this Mural with help from the OFA data division. Then we distilled our learning further into the insights below.
+Raw notes from interviews were synthesized in Mural with the OFA data division. Then we distilled our learning further into the insights below.
 
 **About the data submission process**
 
@@ -217,7 +217,7 @@ Data submitters often need to verify the status of their transmission, but aren�
 OFA regional program specialists also need this information to help their grantees. As one regional program specialist said: 
 * “I can’t tell what they submit... Before I didn’t have any idea if they submitted unless [OFA data team member] said there was a problem... Now, when they submit data, they have to send a screenshot to me and [OFA data team members] to show they submitted.”
 
-Confirmation emails are (sometimes) sent by the current system, but not consistently. One participant outlined the information they felt was missing from these emails, including: 
+Confirmation emails are (sometimes) sent by the current system, but not consistently. [One participant outlined the information they felt was missing from these emails](https://docs.google.com/document/d/161fhHr9y5LenRw-U9lxJgBH_WA2EWnu89S3P3LaIoxY/edit), including: 
 * An easy way to know which accepted and for which calendar quarter. This is currently stated in the body of the email, rather than the subject.
 * The date the file was transmitted to ACF. Currently the email reports when the file was accepted into ACF’s database.
 * A way to see what data was accepted to the system
@@ -254,7 +254,7 @@ We asked about how Covid-19 had impacted their TANF data submission process. Som
 Most of our fTANF users mentioned that they or someone else on their team imported data into fTANF. This was especially common when discussing how they manage sampled case-level data, which at a minimum is ~250 entries for active cases and 67 for closed cases.  
 
 * When walking through their process with ftanf: “Everything is pre-populated. The programmer does that.”
-The participant shared a cheat sheet provided by their vendor on how to move data from their case management system to fTANF. The vendor provides a program that the participant runs to migrate the data from the case management system to fTANF.
+The participant [shared a cheat sheet](https://drive.google.com/open?id=1m56fMnwa2eK0czxKxmiGetOJ2UGIQTM5) provided by their vendor on how to move data from their case management system to fTANF. The vendor provides a program that the participant runs to migrate the data from the case management system to fTANF.
 * The participant shared a screenshot of the file they export from their case management system and import into fTANF. The file is in the fTANF txt format. 
 * When submitting simpler data reports, like the Section 3 aggregate report, data submitters may just copy over or key-in the values. Some data submitters shared that they use Excel workbooks to track their Section 3 aggregate data and Section 4 stratum data, and would copy from these files into the TDRS extranet or fTANF. 
 
