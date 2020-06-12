@@ -37,4 +37,24 @@ Internally, we also wanted to:
 * Identify barriers to iterative research before a vendor comes on board.
 
 ### Findings
-_This research is ongoing._
+[Full findings here](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
+
+**About the data submission process**
+
+* There isn’t shared language between OFA and STTs on TANF data concepts and tools
+* Data submitters often have years of TANF reporting experience and manage other mandated reports and data requests
+* Creating flat files in fTANF is a time-consuming, “moody” process, but there’s also anxiety about changing something established and well-known.
+* It can take multiple data sources to create a complete data submission.
+* Getting data to OFA can be a collaborative effort between many people
+* Creating “a perfect file” is really hard; Data submitters have to resolve downstream data errors, meet TDRS formatting requirements, and wait a long time for feedback.
+* It’s hard to confirm when and what data has been transmitted, and data submitters need that information.
+* Covid-19 means adapting to new processes and distractions.
+* Data submitters do a mix of importing and manual entry to build flat files, depending on the section
+* The TDRS extranet is really missed, especially how it provided a way to submit data and view past data to confirm status
+
+
+**About the prototypes**
+
+* The XLS template could be a stop-gap for Sections 3 and 4, but submitters are skeptical about Sections 1 and 2.
+* There were unfamiliar fields and layouts in the XLS template
+* Seeing why errors happen and getting training on data rules is appreciated, but more detail is needed on where errors are happening
