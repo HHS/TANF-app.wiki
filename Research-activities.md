@@ -1,24 +1,3 @@
-## Fall 2019 - Discovery
-### Approach
-As a part of 18Fs’ initial discovery research, we...
-* Interviewed stakeholders across the Office of Family Assistance (OFA), as well as states, tribes, and territories (STT), to better understand their needs and perspectives.
-* Mapped processes to better understand the data reporting system holistically.
-* Conducted background and technical research.
-
-### Findings
-Our key findings from user research included...
-* Improved data validation would have the most immediate and long-lasting impact on OFA’s work. 
-* The current data reporting system requires significant labor from STTs without offering them anything in return. This is more true than ever now that the extranet has been retired.
-* OFA has limited insight into STTs’ decision making process, or even how data moves from STTs’ own systems into the format required for federal transmission.
-* TDRS was built during a time of storage and processing considerations. Modern databases do not have those constraints.
-* With more than 100 state, territory, and tribal programs, as well as a brittle legacy system, a careful approach to modernization is needed.
-
-We also identified these preliminary user groups that would be served by a new TDRS:
-* **Grantee admin**: Staff within the US states, territories, and tribes that receive block grant TANF funding from the federal government. These individuals are responsible for reporting data about TANF recipients to OFA through TDRS. 
-* **OFA analyst**: OFA staff who review, analyze, and report on grantee data submitted through TDRS.
-* **Grantee program director**: Manages grantee admins and trains them on how to submit data to OFA.
-* **OFA program director**: Responsible for reporting about the TANF program to Congress and other stakeholders. They also manage permissions to the TDRS system.
-
 ## Spring 2020 - Digging into the local experience
 ### Approach
 Our next round of research centered on getting a more detailed understanding of what STTs’ staff experience when submitting TANF data to OFA and exploring their use of sunsetted legacy tools (the fTANF.exe application and the TDRS Extranet).
@@ -37,7 +16,7 @@ Internally, we also wanted to:
 * Identify barriers to iterative research before a vendor comes on board.
 
 ### Findings
-[Full findings here](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
+[Research plan and full findings here](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
 
 **About the data submission process**
 
@@ -58,3 +37,25 @@ Internally, we also wanted to:
 * The XLS template could be a stop-gap for Sections 3 and 4, but submitters are skeptical about Sections 1 and 2.
 * There were unfamiliar fields and layouts in the XLS template
 * Seeing why errors happen and getting training on data rules is appreciated, but more detail is needed on where errors are happening
+
+
+## Fall 2019 - Discovery
+### Approach
+As a part of 18Fs’ initial discovery research, we...
+* Interviewed stakeholders across the Office of Family Assistance (OFA), as well as states, tribes, and territories (STT), to better understand their needs and perspectives.
+* Mapped processes to better understand the data reporting system holistically.
+* Conducted background and technical research.
+
+### Findings
+Our key findings from user research included...
+* Improved data validation would have the most immediate and long-lasting impact on OFA’s work. 
+* The current data reporting system requires significant labor from STTs without offering them anything in return. This is more true than ever now that the extranet has been retired.
+* OFA has limited insight into STTs’ decision making process, or even how data moves from STTs’ own systems into the format required for federal transmission.
+* TDRS was built during a time of storage and processing considerations. Modern databases do not have those constraints.
+* With more than 100 state, territory, and tribal programs, as well as a brittle legacy system, a careful approach to modernization is needed.
+
+We also identified these preliminary user groups that would be served by a new TDRS:
+* **Grantee admin**: Staff within the US states, territories, and tribes that receive block grant TANF funding from the federal government. These individuals are responsible for reporting data about TANF recipients to OFA through TDRS. 
+* **OFA analyst**: OFA staff who review, analyze, and report on grantee data submitted through TDRS.
+* **Grantee program director**: Manages grantee admins and trains them on how to submit data to OFA.
+* **OFA program director**: Responsible for reporting about the TANF program to Congress and other stakeholders. They also manage permissions to the TDRS system.
