@@ -26,7 +26,7 @@ The most common errors are out-of-range errors and cross-element errors.
 
 OFA provides documentation on current data validation rules on their website. However, the current validation still lets bad data in. We'll need to identify the validation we want rather than tracing what errors are currently produced by the system .
 
-*Existing data constraints for the current system:*
+### Existing data constraints for the current system:
 * [Final TANF & SSP-MOE Data Reporting System Transmission Files Layouts and Edits](https://www.acf.hhs.gov/ofa/resource/tanf-acf-pi-2017-05)
 
 * [TANF-ACF-PI-2017-05](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header)
