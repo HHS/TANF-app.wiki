@@ -14,8 +14,19 @@ TDRS will use Github as its SaaS based source version control manager to allow f
 CircleCI This is a continuous integration and delivery SaaS tool to ensure quality assurance of 18F developed products. It is used to automate builds, testing, and deploys from GitHub. CircleCI has an FedRAMP ATO on file. 
 
 ## Known data validation constraints
+Data reports are checked by TDRS to ensure that they are in the right format and meet the data validation rules. There are a couple of kinds of validation that we know about:
 
-Existing data constraints for the current system:
+* Out-of-range errors: When an invalid value is submitted. Example: submitting 3 for the gender field, which only accepts values of 1 or 2)
+
+* Cross-element errors: When data elements show conflicting information within the same section / file . Example: A family's benefits come from a federal funding stream, but is then later shown to be exempt from federal time limits.
+
+* Cross-section errors: When data elements show conflicting information across sections / files. 
+
+The most common errors are out-of-range errors and cross-element errors.
+
+OFA provides documentation on current data validation rules on their website. However, the current validation still lets bad data in. We'll need to identify the validation we want rather than tracing what errors are currently produced by the system .
+
+*Existing data constraints for the current system:*
 * [Final TANF & SSP-MOE Data Reporting System Transmission Files Layouts and Edits](https://www.acf.hhs.gov/ofa/resource/tanf-acf-pi-2017-05)
 
 * [TANF-ACF-PI-2017-05](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header)
