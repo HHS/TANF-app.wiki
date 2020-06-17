@@ -5,7 +5,7 @@ Final RFQ - TK
 # Contracting Officer's Representative (COR)
 
 ## OFA COR 
-[OFA COR Delegation Letter - coming soon](https://github.com/18F/Miatta18F-UploadTestDoc)
+[OFA COR Delegation Letter - coming soon](https://github.com/HHS/TANF-app/blob/master/docs/Acronym%20Guide.pdf)
 
 - Inspect deliverables against QASP (with the Product Owner)
 
