@@ -4,7 +4,8 @@ Final RFQ - TK
 
 # Contracting Officer's Representative (COR)
 
-## OFA COR
+## OFA COR 
+[OFA COR Delegation Letter - coming soon]
 
 - Inspect deliverables against QASP (with the Product Owner)
 
@@ -20,6 +21,7 @@ Final RFQ - TK
 
 
 ## 18F COR
+[18F COR Delegation Letter - coming soon]
 
 - Approve invoices
 
