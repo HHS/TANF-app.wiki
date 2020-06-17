@@ -14,3 +14,8 @@ TDRS will use Github as its SaaS based source version control manager to allow f
 CircleCI This is a continuous integration and delivery SaaS tool to ensure quality assurance of 18F developed products. It is used to automate builds, testing, and deploys from GitHub. CircleCI has an FedRAMP ATO on file. 
 
 ## Known data validation constraints
+
+Existing data constraints for the current system:
+* [Final TANF & SSP-MOE Data Reporting System Transmission Files Layouts and Edits](https://www.acf.hhs.gov/ofa/resource/tanf-acf-pi-2017-05)
+
+* [TANF-ACF-PI-2017-05](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header)
