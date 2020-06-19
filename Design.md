@@ -7,7 +7,7 @@ Design principles are concise, specific guidelines for generating and evaluating
 
 ## Visual styling
 
-### ACF style constraints   
+### ACF styles   
 Information on existing ACF styles can be found in the [ACF Digital Toolbox](https://www.acf.hhs.gov/digital-toolbox)
 * [Colors](https://www.acf.hhs.gov/digital-toolbox/visuals/visual-style-guide)
 * [Typography](https://www.acf.hhs.gov/digital-toolbox/visuals/typography-and-fonts)
