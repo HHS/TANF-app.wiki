@@ -16,7 +16,7 @@ CircleCI This is a continuous integration and delivery SaaS tool to ensure quali
 ## Known data validation constraints
 Data reports are checked by TDRS to ensure that they are in the right format and meet the data validation rules. There are a couple reasons why an error can occur. Here's the ones we've identified so far: 
 
-* Out-of-range errors: When an invalid value is submitted. Example: submitting 3 for the gender field, which only accepts values of 1 or 2)
+* Out-of-range errors: When an invalid value is submitted. Example: submitting 3 for the gender field, which only accepts values of 1 or 2.
 
 * Cross-element errors: When data elements show conflicting information within the same section / file . Example: A family's benefits come from a federal funding stream, but is then later shown to be exempt from federal time limits.
 
