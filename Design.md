@@ -10,6 +10,13 @@ Resources:
 * [plainlanguage.gov](https://plainlanguage.gov/)
 * [18F content guide](https://content-guide.18f.gov/)
 
+## Accessibility
+Everyone who works on government websites has a role to play in making federal resources accessible and inclusive.
+
+*Resources*
+* [Accessibility for teams](https://accessibility.digital.gov/)
+* [18F Accessibility guide](https://accessibility.18f.gov/)
+
 ## Visual styling
 
 ### ACF styles   
