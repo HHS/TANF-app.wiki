@@ -14,7 +14,7 @@ TDRS will use Github as its SaaS based source version control manager to allow f
 CircleCI This is a continuous integration and delivery SaaS tool to ensure quality assurance of 18F developed products. It is used to automate builds, testing, and deploys from GitHub. CircleCI has an FedRAMP ATO on file. 
 
 ## Known data validation constraints
-Data reports are checked by TDRS to ensure that they are in the right format and meet the data validation rules. There are a couple of kinds of validation that we know about:
+Data reports are checked by TDRS to ensure that they are in the right format and meet the data validation rules. There are a couple reasons why an error can occur. Here's the ones we've identified so far: 
 
 * Out-of-range errors: When an invalid value is submitted. Example: submitting 3 for the gender field, which only accepts values of 1 or 2)
 
