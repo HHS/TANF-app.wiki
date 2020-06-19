@@ -6,14 +6,14 @@ Design principles are concise, specific guidelines for generating and evaluating
 ## Content guide
 We're continuing to learn about the content needs of the new TDRS. Future teams should plan to write in plain language and continually test site navigation and comprehension. 
 
-Resources:
+**Resources:**
 * [plainlanguage.gov](https://plainlanguage.gov/)
 * [18F content guide](https://content-guide.18f.gov/)
 
 ## Accessibility
 Everyone who works on government websites has a role to play in making federal resources accessible and inclusive.
 
-*Resources*
+**Resources:**
 * [Accessibility for teams](https://accessibility.digital.gov/)
 * [18F Accessibility guide](https://accessibility.18f.gov/)
 
