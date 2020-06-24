@@ -14,7 +14,6 @@ Final RFQ - to come
 - Coordinate IDs, system access, background checks, etc. (with the Product Owner)
 - Main contributor to the annual contractor performance assessment (with input from the Product Owner)
 - Record all actions taken as COR
-- Monitor contractor’s status (with the Product Owner)
 - First line COR to respond to performance issues 
 - Initiate exercising of option periods
 - Secure funding for additional work or exercising options
