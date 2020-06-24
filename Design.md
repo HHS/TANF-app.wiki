@@ -7,6 +7,7 @@ Design principles are concise concepts that we optimize for when generating and 
 We're continuing to learn about the content needs of the new TDRS. Future teams should plan to write in plain language and continually test site navigation and comprehension. 
 
 **Resources:**
+* [ACF content guide](https://www.acf.hhs.gov/digital-toolbox/content)
 * [plainlanguage.gov](https://plainlanguage.gov/)
 * [18F content guide](https://content-guide.18f.gov/)
 
