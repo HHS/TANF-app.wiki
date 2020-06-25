@@ -1,4 +1,4 @@
-# Quick TANF Program Overview
+# Quick Overview
 
 In 1996, Temporary Assistance for Needy Families (TANF) program was created and replaced Aid to Families with Dependent Children (commonly called welfare). Since then, the program has served as one of the nation’s primary economic security and stability programs for low-income families with children. 
 
