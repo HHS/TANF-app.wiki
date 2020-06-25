@@ -12,11 +12,12 @@ We're continuing to learn about the content needs of the new TDRS. Future teams 
 * [18F content guide](https://content-guide.18f.gov/)
 
 ## Accessibility
-Everyone who works on government websites has a role to play in making federal resources accessible and inclusive.
+Everyone who works on government websites has a role to play in making federal resources accessible and inclusive. The new TDRS should meet 508 accessibility standards and use accessible design and development best practices.
 
 **Resources:**
 * [Accessibility for teams](https://accessibility.digital.gov/)
 * [18F Accessibility guide](https://accessibility.18f.gov/)
+* [Section508.gov](https://www.section508.gov/)
 
 ## Visual styling
 
