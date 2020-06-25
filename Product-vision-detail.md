@@ -7,6 +7,7 @@ We've developed a stakeholder map ([Mural link](https://app.mural.co/t/gsa6/m/gs
 We've included more detail about TDRS audiences in on our [user types page](https://github.com/HHS/TANF-app/wiki/User-types).
 
 ## How we prioritize
-## Roadmap
-## Link to Trello backlog
-## Product Owner Focused Prod-tastic resources
+## Product Roadmap
+## Backlog
+## Prod-tastic Resources
+Prod-tastic is a workshop series created to familiarize the OFA product owner with Product Thinking and Human Centered Design concepts and to collaborate on building alignment artifacts for the new TDRS project. 
