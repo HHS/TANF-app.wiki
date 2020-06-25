@@ -4,4 +4,4 @@
 
 * [Current TDRS](https://github.com/HHS/TANF-app/wiki/current-tdrs-system)
 
-* [Glossary and Acronyms](https://github.com/HHS/TANF-app/wiki/tanf-glossary)
+* [Glossary and Acronyms](https://github.com/HHS/TANF-app/wiki/Project-Glossary)
