@@ -1,8 +1,8 @@
 ## Administration for Children and Families Structure
 
 * HHS = Health & Human Services = federal agency
-*   ACF = Administration for Children & Families = division
-*     OCIO = Office of the Chief Information Officer
+  * ACF = Administration for Children & Families = division
+    * OCIO = Office of the Chief Information Officer
 * Each division within HHS has an OCIO 
 * OFA = Office of Family Assistance = Office
 * TANF = Temporary Assistance to Needy Families = program
