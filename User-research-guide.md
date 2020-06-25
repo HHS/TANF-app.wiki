@@ -14,8 +14,8 @@ We used a number of resources from [the 18F UX guide](https://github.com/18F/ux-
 We’ve worked with a few partners to recruit users for research:
 
 * Our OFA product owner has helped us connect with regional offices and OFA stakeholders.
-* Regional program specialists have helped us connect with TDRS users in states and territories.
-* The Division of Tribal TANF has helped us connect with TDRS users in tribes. 
+* OFA regional offices have helped us connect with TDRS users in states, territories, and tribes.
+* The Division of Tribal TANF Management has helped us connect with TDRS users in tribes. 
 
 
 ## Ethics and privacy
