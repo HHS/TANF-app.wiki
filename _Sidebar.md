@@ -1,4 +1,4 @@
-* [New TDRS Home](https://github.com/HHS/TANF-app/wiki/New-TDRS-Home)
+* [New TDRS Home](https://github.com/HHS/TANF-app/wiki)
 * [How We Work](https://github.com/HHS/TANF-app/wiki/How-we-work)
 * [Agency & Program Background](https://github.com/HHS/TANF-app/wiki/Agency-and-Program-Background)
 * [Product Strategy](https://github.com/HHS/TANF-app/wiki/Product-strategy)
