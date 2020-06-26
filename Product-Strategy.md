@@ -6,7 +6,11 @@ We've developed a [stakeholder map](https://app.mural.co/t/gsa6/m/gsa6/159225428
 
 We've included more detail about TDRS audiences in on our [user types page](https://github.com/HHS/TANF-app/wiki/User-types).
 
-## How we prioritize
+## Product Roadmap
+
+## Backlog
+
+## Prioritizing Work
 For this project, the team is trying to weigh and balance three primary considerations--
 1. Does it meet users' needs?
 2. Does it advance the mission?
@@ -16,17 +20,16 @@ We will use a variety of tools and methods to answer these questions, some of th
 
 1. Does it meet users' needs?
 2. Does it advance the mission?
+
 3. Is it technically feasible and sound?
+* Would a spike help us assess technical feasibility?
 * If 3rd party solution, is it ATO'd?
-* Would a spike help?
 * Is it API-oriented?
 * Is it well documented?
 * Is it being continually updated?
 * Is another part of ACF using it already?
 * How long will it take to put it in?
 
-## Product Roadmap
 
-## Backlog
 ## Prod-tastic Resources
 Prod-tastic is a [workshop series](https://drive.google.com/drive/folders/1rHpaL34P5qgx5eBOeOlCSUgkBP4bzdFQ) created to familiarize the OFA product owner with Product Thinking and Human Centered Design concepts and to collaborate on building alignment artifacts for the new TDRS project. We developed the TANF Theory of Change, product vision statement, a first draft of Design Principles, product roadmap, and product backlog in these conversations. 
