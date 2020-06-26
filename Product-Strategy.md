@@ -2,11 +2,17 @@
 OFA will build a new, secure, web-based data reporting system to improve the federal reporting experience for TANF grantees and federal staff. The new system will allow grantees to easily submit accurate data and be confident that they have fulfilled their reporting requirements. This will reduce the burden on all users, improve data quality, inform better policy and programs, and ultimately help low-income families.
 
 ## Project Stakeholders
-We've developed a stakeholder map ([Mural link](https://app.mural.co/t/gsa6/m/gsa6/1592254280716/2ae8293a3233a95941d548cda4f373faab96b40b)) to outline the different groups that are affected by this project. Some groups directly interact with TDRS, while others contribute or are influenced by TANF data indirectly. 
+We've developed a [stakeholder map](https://app.mural.co/t/gsa6/m/gsa6/1592254280716/2ae8293a3233a95941d548cda4f373faab96b40b) to outline the different groups that are affected by this project. Some groups directly interact with TDRS, while others contribute or are influenced by TANF data indirectly. 
 
 We've included more detail about TDRS audiences in on our [user types page](https://github.com/HHS/TANF-app/wiki/User-types).
 
 ## How we prioritize
+For this project, the team is trying to weigh and balance three primary considerations--
+1. Is it what users want?
+2. Does it advance the mission?
+3. Is it technically feasible?
+
+We will use a variety of tools and methods to answer these questions, some of these roll up tidily under one specific consideration, while others help us understand two or even all three considerations. 
 
 
 ## Product Roadmap
