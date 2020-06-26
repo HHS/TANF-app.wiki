@@ -13,4 +13,4 @@ We've included more detail about TDRS audiences in on our [user types page](http
 
 ## Backlog
 ## Prod-tastic Resources
-Prod-tastic is a workshop series created to familiarize the OFA product owner with Product Thinking and Human Centered Design concepts and to collaborate on building alignment artifacts for the new TDRS project. We developed the TANF Theory of Change, product vision statement, a first draft of Design Principles, product roadmap, and product backlog in these conversations. [Prod-tastic slide decks](https://drive.google.com/drive/folders/1rHpaL34P5qgx5eBOeOlCSUgkBP4bzdFQ). 
+Prod-tastic is a [workshop series]((https://drive.google.com/drive/folders/1rHpaL34P5qgx5eBOeOlCSUgkBP4bzdFQ)) created to familiarize the OFA product owner with Product Thinking and Human Centered Design concepts and to collaborate on building alignment artifacts for the new TDRS project. We developed the TANF Theory of Change, product vision statement, a first draft of Design Principles, product roadmap, and product backlog in these conversations. 
