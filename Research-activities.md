@@ -16,6 +16,7 @@ Internally, we also wanted to:
 * Identify barriers to iterative research before a vendor comes on board.
 
 ### Findings
+[Research plan and full findings here](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
 
 **About the data submission process**
 
@@ -37,7 +38,8 @@ Internally, we also wanted to:
 * There were unfamiliar fields and layouts in the XLS template
 * Seeing why errors happen and getting training on data rules is appreciated, but more detail is needed on where errors are happening
 
-[Research plan and full findings here](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
+**Updated artifacts**
+* We updated [our stakeholder map](https://github.com/HHS/TANF-app/wiki/Product-Strategy#project-stakeholders) and [user personas](https://github.com/HHS/TANF-app/wiki/User-types).
 
 
 ## Fall 2019 - Discovery
