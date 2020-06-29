@@ -1,6 +1,4 @@
-## Link to user stories on Trello
-
-# User types
+# Our users
 
 We've identified a number of groups who are affected by this project. Some of them interact with TDRS directly, and some are impacted indirectly.
 
