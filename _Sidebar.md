@@ -4,7 +4,7 @@
 * [User Research](https://github.com/HHS/TANF-app/wiki/User-research-guide)
   * [2020, Spring: Understanding the local experience
 ](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
-* [Prototypes](https://github.com/HHS/TANF-app/wiki/Exisiting-prototypes)
+* [Prototypes](https://github.com/HHS/TANF-app/wiki/Existing-prototypes)
 * [Technical Infrastructure](https://github.com/HHS/TANF-app/wiki/Technical-considerations)
 * [Design](https://github.com/HHS/TANF-app/wiki/Design)
 * [Acquisition](https://github.com/HHS/TANF-app/wiki/Acquisition)
