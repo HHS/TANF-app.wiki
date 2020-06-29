@@ -8,5 +8,5 @@
       * **TANF = Temporary Assistance to Needy Families** = A program that administers block grants to states, tribes, and territories to help needy families. No one actually "works in TANF," it’s not an entity but an initiative.
         * **TDRS = TANF Data Reporting System** = A product for managing data from TANF grantees
    
-
+## Relevant ACF Background/Goals
 
