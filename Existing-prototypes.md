@@ -1,13 +1,7 @@
-## TANF APP prototype
+## [TANF APP prototype](https://github.com/HHS/TANF-app)
 * How was it created? 
-
 * Current state of development
 
-[HHS TANF](https://github.com/HHS/TANF-app)
-
-## CSV FTANF prototype
+## [CSV FTANF prototype](https://github.com/HHS/TANF-app/https://github.com/HHS/TANF-app/blob/master/ftanf.py)
 * How was it created? 
-
-
 * Current state of development
-[HHS TANF](https://github.com/HHS/TANF-app/https://github.com/HHS/TANF-app/blob/master/ftanf.py)
