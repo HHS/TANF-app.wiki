@@ -1,6 +1,6 @@
 # Who are our users?
 
-We've identified a number of groups who are affected by this project. Some of them interact with TDRS directly, and some are impacted indirectly.
+[We've identified a number of groups who are affected by this project](https://github.com/HHS/TANF-app/wiki/Product-Strategy#project-stakeholders). Some of them interact with TDRS directly, and some are impacted indirectly.
 
 The initial TDRS personas we've identified are outlined below. 
 
