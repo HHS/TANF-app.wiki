@@ -7,7 +7,7 @@
 * [Glossary](https://github.com/HHS/TANF-app/wiki/Project-Glossary)
 
 # User Research
-* [User Research](https://github.com/HHS/TANF-app/wiki/User-research-guide)
+* [User Research Guide](https://github.com/HHS/TANF-app/wiki/User-research-guide)
 * [Research Activities](https://github.com/HHS/TANF-app/wiki/Research-activities)
 * [Open Questions](https://github.com/HHS/TANF-app/wiki/Open-research-questions)
 * [User Types](https://github.com/HHS/TANF-app/wiki/User-types)
