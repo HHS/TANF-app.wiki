@@ -11,7 +11,10 @@
 * Susan Golonka, OFA, project executive sponsor
 * Deborah List, OFA, 
 * Dvora Wilensky, OFA, project COR
+* Denise
+* Stan
 * Kathleen Moore, OPRE, liaison
+* Audrey
 * Miatta Myers, 18F, acquisition consultant
 * Brian Burns, GSA, contracting officer
 * TBD, 18F, COR
