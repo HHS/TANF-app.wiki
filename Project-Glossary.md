@@ -7,6 +7,7 @@
 **Extranet** - aka "TDRS Extranet" was a website where STTs could submit Section 3 aggregate data and Section 4 stratum reports through a web form. The TDRS extranet also allowed STTs and regional program specialists to view the data that had been accepted into the OFA system. The extranet is no longer available.
 
 **Flat file** - aka “fTANF files”, “the fTANF format”, “txt files”, “file layouts”, “transmission files” all these usually refer to data formatted according to the special file format currently accepted by TDRS. This is a txt file format that is not human readable, and required data to be in a specific character order. More detail is available on the ACF website.  
+
 **Health & Human Services (HHS)** - A federal agency
 
 **fTANF.exe** - aka “fTANF”, “the executables”, “the grid” all refer to a desktop application that STTs could download to prepare flat data files that could then be exported and submitted to OFA. fTANF.exe can prepare all sections of data, and data could be entered by importing a flat file or manually inputting values. The application is no longer supported and doesn’t work on newer versions of Windows, but many STTs still use it on older machines.
