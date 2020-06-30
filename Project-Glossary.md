@@ -8,7 +8,7 @@
 
 **Office of Family Assistance (OFA)** - An office that administers a group of programs
 
-**Division of Data and Improvement (OPRE) - An office that focuses on increasing the quality, usefulness, sharing, and analysis of data to improve ACF programs and program participants’ outcomes
+**Division of Data and Improvement (OPRE)** - An office that focuses on increasing the quality, usefulness, sharing, and analysis of data to improve ACF programs and program participants’ outcomes
 
 **Software Development Lifecycle (SDLC)**
 
