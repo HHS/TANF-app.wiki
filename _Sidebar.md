@@ -2,6 +2,7 @@
 * [Agency & Program Background](https://github.com/HHS/TANF-app/wiki/Agency-and-Program-Background)
 * [Product Strategy](https://github.com/HHS/TANF-app/wiki/Product-strategy)
 * [User Research](https://github.com/HHS/TANF-app/wiki/User-research-guide)
+  * [Who are our users?](https://github.com/HHS/TANF-app/wiki/User-types)
   * [2020, Spring: Understanding the local experience
 ](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
 * [Prototypes](https://github.com/HHS/TANF-app/wiki/Existing-prototypes)
