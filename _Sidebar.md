@@ -1,9 +1,11 @@
-* [New TDRS Home](https://github.com/HHS/TANF-app/wiki)
 # Background
+* [New TDRS Home](https://github.com/HHS/TANF-app/wiki)
 * [Agency Background](https://github.com/HHS/TANF-app/wiki/agency-background)
 * [TANF Program](https://github.com/HHS/TANF-app/wiki/TANF-Program)
 * [Current TDRS](https://github.com/HHS/TANF-app/wiki/current-tdrs-system)
 * [Product Strategy](https://github.com/HHS/TANF-app/wiki/Product-strategy)
+* [Glossary](https://github.com/HHS/TANF-app/wiki/Project-Glossary)
+
 # User Research
 * [User Research](https://github.com/HHS/TANF-app/wiki/User-research-guide)
   * [Who are our users?](https://github.com/HHS/TANF-app/wiki/User-types)
@@ -11,7 +13,8 @@
 ](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
 * [Prototypes](https://github.com/HHS/TANF-app/wiki/Existing-prototypes)
 * [Technical Infrastructure](https://github.com/HHS/TANF-app/wiki/Technical-considerations)
+
+# Design
 * [Design](https://github.com/HHS/TANF-app/wiki/Design)
 * [Acquisition](https://github.com/HHS/TANF-app/wiki/Acquisition)
 * [How We Work](https://github.com/HHS/TANF-app/wiki/How-we-work)
-* [Glossary](https://github.com/HHS/TANF-app/wiki/Project-Glossary)
