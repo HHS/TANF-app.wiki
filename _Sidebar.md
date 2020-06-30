@@ -8,8 +8,11 @@
 
 # User Research
 * [User Research](https://github.com/HHS/TANF-app/wiki/User-research-guide)
-  * [Who are our users?](https://github.com/HHS/TANF-app/wiki/User-types)
-  * [2020, Spring: Understanding the local experience
+* [Research Activities](https://github.com/HHS/TANF-app/wiki/Research-activities)
+* [Open Questions](https://github.com/HHS/TANF-app/wiki/Open-research-questions)
+* [User Types](https://github.com/HHS/TANF-app/wiki/User-types)
+* [Who are our users?](https://github.com/HHS/TANF-app/wiki/User-types)
+* [2020, Spring: Understanding the local experience
 ](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
 
 # Technical Documentation
