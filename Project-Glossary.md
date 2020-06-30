@@ -4,6 +4,8 @@
 
 **Health & Human Services (HHS)** - A federal agency
 
+**ISSO**
+
 **Office of the Chief Information Officer (OCIO)** - An office that oversees ACF technology
 
 **Office of Family Assistance (OFA)** - An office that administers a group of programs
@@ -12,7 +14,7 @@
 
 **Software Development Lifecycle (SDLC)**
 
-**States, Tribes, and Territories (STT)**
+**States, Tribes, and Territories (STT)** aka "grantees" who receive block grants from OFA for TANF programs and cash assistance that they then distribute to families in their jurisdiction.
 
 **TANF Data Reporting System (TDRS)** - A product for managing data from TANF grantees
 
