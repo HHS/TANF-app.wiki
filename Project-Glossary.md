@@ -1,16 +1,24 @@
-**ACF** - Administration for Children and Families
+**Administration for Children and Families (ACH)** - A division of the Health & Human Services agency.
 
-**ATO** - Authority to Operate
+**Authority to Operate (ATO)** 
 
-**OFA** - Office of Family Assistance
+**Health & Human Services (HHS)** - A federal agency
 
-**SDLC** - Software Development Lifecycle
+**Office of the Chief Information Officer (OCIO)** - An office that oversees ACF technology
 
-**STT** - States, Tribes, and Territories
+**Office of Family Assistance (OFA)** - An office that administers a group of programs
 
-**TANF** - Temporary assistance for needy families
+**Division of Data and Improvement (OPRE) - An office that focuses on increasing the quality, usefulness, sharing, and analysis of data to improve ACF programs and program participants’ outcomes
 
-**TDRS** - TANF data reporting system
+**Software Development Lifecycle (SDLC)**
+
+**States, Tribes, and Territories (STT)**
+
+**TANF Data Reporting System (TDRS)** - A product for managing data from TANF grantees
+
+**Temporary Assistance to Needy Families (TANF)** - A program that administers block grants to states, tribes, and territories to help needy families. No one actually "works in TANF," it’s not an entity but an initiative.
+
+
 
 
 
