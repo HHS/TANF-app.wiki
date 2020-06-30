@@ -2,9 +2,14 @@
 
 **Authority to Operate (ATO)** 
 
+**Data reports** aka "Section 1/2/3/4 data" these terms refer to the type of data STTs submit to OFA. There are four types of data reports that STTs can submit. When sending universal data, STTs submit Section 1, 2, and 3 data reports based on the entire case load. When sending sampled data, states and territories submit Section 1 and 2 data reports based on sampled cases, Section 3 based on the entire case load, and Section 4 to report the stratum counts. About half of states and territories submit sampled data. OFA staff typically refer to specific data reports by their section number (Section 1, Section 3), while some STTs often use other terms (Disagg, actives, negatives).
+
 **Extranet** - aka "TDRS Extranet" was a website where STTs could submit Section 3 aggregate data and Section 4 stratum reports through a web form. The TDRS extranet also allowed STTs and regional program specialists to view the data that had been accepted into the OFA system. The extranet is no longer available.
 
+**Flat file** - aka “fTANF files”, “the fTANF format”, “txt files”, “file layouts”, “transmission files” all these usually refer to data formatted according to the special file format currently accepted by TDRS. This is a txt file format that is not human readable, and required data to be in a specific character order. More detail is available on the ACF website.  
 **Health & Human Services (HHS)** - A federal agency
+
+**fTANF.exe** - aka “fTANF”, “the executables”, “the grid” all refer to a desktop application that STTs could download to prepare flat data files that could then be exported and submitted to OFA. fTANF.exe can prepare all sections of data, and data could be entered by importing a flat file or manually inputting values. The application is no longer supported and doesn’t work on newer versions of Windows, but many STTs still use it on older machines.
 
 **ISSO**
 
@@ -18,22 +23,7 @@
 
 **States, Tribes, and Territories (STT)** aka "grantees" who receive block grants from OFA for TANF programs and cash assistance that they then distribute to families in their jurisdiction.
 
-**TANF Data Reporting System (TDRS)** - A product for managing data from TANF grantees
+**TANF Data Reporting System (TDRS)** - The system used to collect, store, and access TANF data from STTs.
 
 **Temporary Assistance to Needy Families (TANF)** - A program that administers block grants to states, tribes, and territories to help needy families. No one actually "works in TANF," it’s not an entity but an initiative.
-
-
-
-
-Other names: “TDRS”, “the extranet”
-The flat file refers to data formatted according to the special file format currently accepted by TDRS. This is a txt file format that is not human readable, and required data to be in a specific character order. More detail is available on the ACF website.
-
-Other names: “fTANF files”, “the fTANF format”, “txt files”, “file layouts”, “transmission files”.
-fTANF.exe is a desktop application that STTs could download to prepare flat data files that could then be exported and submitted to OFA. fTANF.exe can prepare all sections of data, and data could be entered by importing a flat file or manually inputting values. The application is no longer supported and doesn’t work on newer versions of Windows, but many STTs still use it on older machines.
-
-Other names: “fTANF”, “the executables”, “the grid”
-Data reports refer to the type of data STTs submit to OFA. There are four types of data reports that STTs can submit. When sending universal data, STTs submit Section 1, 2, and 3 data reports based on the entire case load. When sending sampled data, states and territories submit Section 1 and 2 data reports based on sampled cases, Section 3 based on the entire case load, and Section 4 to report the stratum counts. About half of states and territories submit sampled data.
-
-Other names: OFA staff typically refer to specific data reports by their section number (Section 1, Section 3), while some STTs often use other terms (Disagg, actives, negatives).
-
 
