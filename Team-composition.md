@@ -14,8 +14,10 @@
 * Dvora Wilensky, OFA, project COR
 * Denise
 * Stan
+* Bethanne Barnes, OPRE director, executive sponsor of data initiatives
 * Kathleen Moore, OPRE, liaison
 * Audrey
+* Penyin Asare, ACF OCIO, project ISSO
 * Miatta Myers, 18F, acquisition consultant
 * Brian Burns, GSA, contracting officer
 * TBD, 18F, COR
