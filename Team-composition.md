@@ -1,15 +1,23 @@
-## OFA Team
-* Lauren Frohlich, product owner
-* Deborah List, OFA interim product owner
+## Primary Product Team
+* Lauren Frohlich, OFA, product owner
+* Thomas Tran, OFA, data subject matter expert
+* Selena Juneau-Vogel, 18F, team lead & product management consultant
+* Laura Gerhardt, 18F, consulting engineer
+* Christine Bath, 18F, user research + designer consultant
 
-## ACF Team
-* Kathleen Moore, OPRE contractor
+## Project Supporters
+* Alexandra Pennington, OFA,  data analysis subject matter expert
+* Yun Song, OFA, data analysis subject matter expert
+* Susan Golonka, OFA, project executive sponsor
+* Deborah List, OFA, 
+* Dvora Wilensky, OFA, project COR
+* Kathleen Moore, OPRE, liaison
+* Miatta Myers, 18F, acquisition consultant
+* Brian Burns, GSA, contracting officer
+* TBD, 18F, COR
 
-## 18F + GSA Team
-* Selena Juneau-Vogel, 18F team lead & PM consultant
-* Miatta Myers, 18F acquisition consultant
-* Brian Burns, GSA contracting officer
-* Christine Bath, 18F user research + designer
-* Laura Gerhardt, 18F consulting engineer
+
+
+
 
 
