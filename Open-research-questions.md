@@ -2,7 +2,9 @@ This is a place to document questions for future research.
 
 ## About the data transmission experience 
 * What is the data transmission experience like for STTs who do not prepare their data reports in house? Meaning, their system handles data transmission or they've hired a third party vendor to manage data transmission.
-* Does the data transmission experience for [tribes with a 477 plan](https://www.indianaffairs.gov/bia/ois/dwd) differ from other tribal data preppers? In what way?
+* What does the data transmission experience for [tribes with a 477 plan](https://www.indianaffairs.gov/bia/ois/dwd) look like? 
+  * Is it different from other tribal data preppers? 
+  * How do OFA and tribes navigate quarterly TANF reporting when 477 allows for an annual reporting option?
 * Understand the experience of STTs submitting universal data, as opposed to sample data. What systems and processes do they use?
 
 ## About reports and feedback
