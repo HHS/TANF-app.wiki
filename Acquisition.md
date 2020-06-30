@@ -1,6 +1,8 @@
-[Draft RFQ](https://github.com/18F/tdrs-app-rfq)
-
-Final RFQ - to come
+# Our Vendor Acquisition Process
+1. Conducted user research and discovery 
+2. Created a [draft RFQ](https://github.com/18F/tdrs-app-rfq) and shared publicly for comments from interested vendors
+3. Sent interested vendors an RFI for examples of their previous user research plans
+4. Finalized[RFQ](link) and sent to qualified vendors
 
 # Contracting Officer's Representative (COR)
 
