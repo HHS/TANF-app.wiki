@@ -24,7 +24,6 @@
 [18F COR Delegation Letter - coming soon]
 
 - Approve invoices
-
 - Initiate and finalize the annual contractor performance assessment
 - Record all actions taken as COR (can be a shared effort with the OFA COR in the Google drive)
 - Monitor the overall health of the contract
