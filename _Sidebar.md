@@ -1,6 +1,10 @@
 * [New TDRS Home](https://github.com/HHS/TANF-app/wiki)
-* [Agency & Program Background](https://github.com/HHS/TANF-app/wiki/Agency-and-Program-Background)
+# Background
+* [Agency Background](https://github.com/HHS/TANF-app/wiki/agency-background)
+* [TANF Program](https://github.com/HHS/TANF-app/wiki/TANF-Program)
+* [Current TDRS](https://github.com/HHS/TANF-app/wiki/current-tdrs-system)
 * [Product Strategy](https://github.com/HHS/TANF-app/wiki/Product-strategy)
+# User Research
 * [User Research](https://github.com/HHS/TANF-app/wiki/User-research-guide)
   * [Who are our users?](https://github.com/HHS/TANF-app/wiki/User-types)
   * [2020, Spring: Understanding the local experience
