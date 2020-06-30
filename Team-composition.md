@@ -4,6 +4,7 @@
 * Selena Juneau-Vogel, 18F, team lead & product management consultant
 * Laura Gerhardt, 18F, consulting engineer
 * Christine Bath, 18F, user research + designer consultant
+* Vendor Team TBD
 
 ## Project Supporters
 * Alexandra Pennington, OFA,  data analysis subject matter expert
