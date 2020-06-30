@@ -11,10 +11,14 @@
   * [Who are our users?](https://github.com/HHS/TANF-app/wiki/User-types)
   * [2020, Spring: Understanding the local experience
 ](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
+
+# Technical Documentation
 * [Prototypes](https://github.com/HHS/TANF-app/wiki/Existing-prototypes)
 * [Technical Infrastructure](https://github.com/HHS/TANF-app/wiki/Technical-considerations)
 
 # Design
 * [Design](https://github.com/HHS/TANF-app/wiki/Design)
+
+# How We Work
 * [Acquisition](https://github.com/HHS/TANF-app/wiki/Acquisition)
 * [How We Work](https://github.com/HHS/TANF-app/wiki/How-we-work)
