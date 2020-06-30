@@ -10,3 +10,4 @@
 * [Design](https://github.com/HHS/TANF-app/wiki/Design)
 * [Acquisition](https://github.com/HHS/TANF-app/wiki/Acquisition)
 * [How We Work](https://github.com/HHS/TANF-app/wiki/How-we-work)
+* [Glossary](https://github.com/HHS/TANF-app/wiki/Project-Glossary)
