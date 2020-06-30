@@ -16,7 +16,7 @@
 
 
 # Technical Documentation
-* [Prototypes](https://github.com/HHS/TANF-app/wiki/Existing-prototypes)
+* [Prototypes](https://github.com/HHS/TANF-app/wiki/Prototypes)
 * [Technical Infrastructure](https://github.com/HHS/TANF-app/wiki/Technical-considerations)
 
 # Design
