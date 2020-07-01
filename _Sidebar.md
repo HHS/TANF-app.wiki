@@ -6,7 +6,8 @@
 * [Glossary](https://github.com/HHS/TANF-app/wiki/Project-Glossary)
 
 # Product Strategy
-* [Product Strategy](https://github.com/HHS/TANF-app/wiki/Product-strategy)
+* [Vision & Stakeholders](https://github.com/HHS/TANF-app/wiki/Product-strategy)
+* [Roadmap & Prioritization](https://github.com/HHS/TANF-app/wiki/Roadmap-and-Prioritization)
 * [Prodtastic Resources](https://github.com/HHS/TANF-app/wiki/Prodtastic-Resources)
 
 # User Research
