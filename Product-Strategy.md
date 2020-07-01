@@ -20,16 +20,5 @@ For this project, the team is trying to weigh and balance three primary consider
 2. Does it advance the mission?
 3. Is it technically feasible and sound?
 
-We will use a variety of tools and methods to answer these questions, some of these roll up tidily under one specific consideration, while others help us understand two or even all three considerations. Here are a few:
+We will use a variety of tools and methods to answer these questions, some of these roll up tidily under one specific consideration, while others help us understand two or even all three considerations. 
 
-1. Does it meet users' needs?
-2. Does it advance the mission?
-
-3. Is it technically feasible and sound?
-* Would a spike help us assess technical feasibility?
-* If 3rd party solution, is it ATO'd?
-* Is it API-oriented?
-* Is it well documented?
-* Is it being continually updated?
-* Is another part of ACF using it already?
-* How long will it take to put it in?
