@@ -1,6 +1,7 @@
 ## MONDAY 7/13 
 
 ### Topic: Introductions
+
 Time: 10:00-11:00 AM ET
 Facilitator: Lauren
 Agenda
