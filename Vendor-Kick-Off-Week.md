@@ -4,7 +4,7 @@
 
 Time: 10:00-11:00 AM ET
 Facilitator: Lauren
-* Agenda
+Agenda
 * Welcome from Susan 
 * Quick overview of agency and team structure 
 * Everyone introduces themselves
