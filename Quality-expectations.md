@@ -1,4 +1,4 @@
-for the new TDRS system
+For the new TDRS system
 
 ## 18F's role in supporting the ACF 
 
