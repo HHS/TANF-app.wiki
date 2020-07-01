@@ -2,10 +2,10 @@
 
 ### Topic: Introductions
 
-Time: 10:00-11:00 AM ET
-Facilitator: Lauren
-Agenda
-
+Time: 10:00-11:00 AM ET         
+Facilitator: Lauren    
+Agenda     
+    
 * Welcome from Susan 
 * Quick overview of agency and team structure 
 * Everyone introduces themselves
@@ -14,9 +14,9 @@ Agenda
 
 ### Topic:  Contract logistics + getting started
 
-Time: 11:00AM-12:00 PM ET
-Facilitator: Miatta + Brian + Lauren
-Agenda
+Time: 11:00AM-12:00 PM ET    
+Facilitator: Miatta + Brian + Lauren    
+Agenda    
 * Overview of partnership between OFA and 18F
 * Contract logistics
 * IT
@@ -25,9 +25,9 @@ Agenda
 
 ### Topic: OCIO governance overview
 
-Time: 1:00-2:00 PM ET
-Facilitator: Lauren + Audrey + Tijan
-Agenda
+Time: 1:00-2:00 PM ET    
+Facilitator: Lauren + Audrey + Tijan    
+Agenda    
 * Overview of Software Development Lifecycle process
 * Overview of ATO process
 
@@ -35,51 +35,51 @@ Agenda
 
 ### Asynchronous work
 
-OFA/18F work on getting Vendor access
-OFA/18F finish prepping content for Wednesday
-Vendor works on reviewing materials
+OFA/18F work on getting Vendor access    
+OFA/18F finish prepping content for Wednesday    
+Vendor works on reviewing materials    
 
 ## WEDNESDAY 7/15 
 
 ### Topic: What we’ve learned and decided so far
 
-Time: 11:00 AM-12:00 PM ET
-Facilitator: Lauren
-Agenda
+Time: 11:00 AM-12:00 PM ET    
+Facilitator: Lauren    
+Agenda    
 * Institutional history and context 
 * Product background 
 
 ### Topic: QASP & Deliverables
 
-Time: 12:00-12:30 PM ET
-Facilitator: Laura
-Agenda
+Time: 12:00-12:30 PM ET    
+Facilitator: Laura    
+Agenda    
 * Deliverables
 * QASP
 * When is the project done?
 
 ### Topic: Some kind of assumptions/risks activity
 
-Time: 4:00-5:00 PM ET
-Facilitator: Vendor
-Possible agenda items
+Time: 4:00-5:00 PM ET    
+Facilitator: Vendor    
+Possible agenda items    
 * Something like “Hopes & Fears”? 
 
 ## THURSDAY 7/16
 
 ### Topic: User research findings
 
-Time: 11:00 AM-12:00 PM ET
-Facilitator: Christine
-Agenda
+Time: 11:00 AM-12:00 PM ET    
+Facilitator: Christine    
+Agenda    
 * What we’ve done so far
 * Product design decisions/considerations
 
 ### Topic: Technical constraints and architectural overview
 
-Time: 1:00-2:00 PM ET
-Facilitator: Laura
-Agenda
+Time: 1:00-2:00 PM ET    
+Facilitator: Laura    
+Agenda    
 * GitHub
 * CircleCI
 * Cloud.gov
@@ -91,9 +91,9 @@ Agenda
 
 ### Topic: How do we want to work?
 
-Time: 11:00 AM - 12:00 PM ET
-Facilitator: Vendor
-Possible agenda items
+Time: 11:00 AM - 12:00 PM ET    
+Facilitator: Vendor    
+Possible agenda items    
 * OFA + 18F how we’ve been working so far
 * Team roles
 * Agile expectations 
@@ -104,9 +104,9 @@ Possible agenda items
 
 ### Topic: Open working session 
 
-Time: 2:00-3:00 PM ET
-Facilitator: Vendor
-Possible agenda items
+Time: 2:00-3:00 PM ET    
+Facilitator: Vendor    
+Possible agenda items    
 * Where should we start next week?
 * Is there anything we agreed on this week that we want to share with other stakeholders?
 * Exact agenda set by Vendor
