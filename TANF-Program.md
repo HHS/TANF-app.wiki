@@ -21,3 +21,6 @@ The “work participation” requirement applies to adults in the household who 
 OFA is limited in what data they can collect. TDRS only tracks the families who receive basic cash assistance, not all the portion spent on programs. Even within the cash assistance realm they are limited because Congress has to determine who data can be collected. Individual states’ eligibility rules and other data is collected by the Urban Institute. 
 
 For more information about the TANF program and how the money is used, listen to [this six part Marketplace podcast series](https://www.marketplace.org/shows/the-uncertain-hour/2016/).
+
+## TANF Theory of Change
+This model diagrams our understanding of how the TANF program aspires to change the world. The program activities on the left lead to outputs and then eventually outcomes which roll up into the ultimate impact we're working towards.
