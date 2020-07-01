@@ -1,0 +1,3 @@
+Prod-tastic is a workshop series created to familiarize the OFA product owner and other stakeholders with Product Thinking and Human Centered Design concepts and to collaborate on building alignment artifacts for the new TDRS project. We developed the TANF Theory of Change, product vision statement, a first draft of Design Principles, product roadmap, and product backlog in these conversations. 
+
+(https://drive.google.com/drive/folders/1rHpaL34P5qgx5eBOeOlCSUgkBP4bzdFQ)
