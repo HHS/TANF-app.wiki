@@ -1,6 +1,6 @@
 ## MONDAY 7/13 
 
-### Topic: Introductions
+### Introductions
 
 Time: 10:00-11:00 AM ET         
 Facilitator: Lauren    
@@ -12,7 +12,7 @@ Agenda
 * Who isn’t here today? What’s their role?
 * Fun thing!
 
-### Topic:  Contract logistics + getting started
+### Contract logistics + getting started
 
 Time: 11:00AM-12:00 PM ET    
 Facilitator: Miatta + Brian + Lauren    
@@ -23,7 +23,7 @@ Agenda
 * Collaboration tools
 * Some stuff to read
 
-### Topic: OCIO governance overview
+### OCIO governance overview
 
 Time: 1:00-2:00 PM ET    
 Facilitator: Lauren + Audrey + Tijan    
@@ -41,7 +41,7 @@ Agenda
 
 ## WEDNESDAY 7/15 
 
-### Topic: What we’ve learned and decided so far
+### What we’ve learned and decided so far
 
 Time: 11:00 AM-12:00 PM ET    
 Facilitator: Lauren    
@@ -49,7 +49,7 @@ Agenda
 * Institutional history and context 
 * Product background 
 
-### Topic: QASP & Deliverables
+### QASP & Deliverables
 
 Time: 12:00-12:30 PM ET    
 Facilitator: Laura    
@@ -58,7 +58,7 @@ Agenda
 * QASP
 * When is the project done?
 
-### Topic: Some kind of assumptions/risks activity
+### Some kind of assumptions/risks activity
 
 Time: 4:00-5:00 PM ET    
 Facilitator: Vendor    
@@ -67,7 +67,7 @@ Possible agenda items
 
 ## THURSDAY 7/16
 
-### Topic: User research findings
+### User research findings
 
 Time: 11:00 AM-12:00 PM ET    
 Facilitator: Christine    
@@ -75,7 +75,7 @@ Agenda
 * What we’ve done so far
 * Product design decisions/considerations
 
-### Topic: Technical constraints and architectural overview
+### Technical constraints and architectural overview
 
 Time: 1:00-2:00 PM ET    
 Facilitator: Laura    
@@ -89,10 +89,11 @@ Agenda
 
 ## FRIDAY 7/16
 
-### Topic: How do we want to work?
+### How do we want to work?
 
 Time: 11:00 AM - 12:00 PM ET    
-Facilitator: Vendor    
+Facilitator: Vendor 
+   
 Possible agenda items    
 * OFA + 18F how we’ve been working so far
 * Team roles
@@ -102,10 +103,11 @@ Possible agenda items
 * Ceremony + meeting scheduling
 * Exact agenda set by Vendor
 
-### Topic: Open working session 
+### Open working session 
 
 Time: 2:00-3:00 PM ET    
-Facilitator: Vendor    
+Facilitator: Vendor
+    
 Possible agenda items    
 * Where should we start next week?
 * Is there anything we agreed on this week that we want to share with other stakeholders?
