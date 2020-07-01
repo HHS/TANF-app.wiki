@@ -35,9 +35,9 @@ Agenda
 
 ### Asynchronous work
 
-OFA/18F work on getting Vendor access    
-OFA/18F finish prepping content for Wednesday    
-Vendor works on reviewing materials    
+* OFA/18F work on getting Vendor access    
+* OFA/18F finish prepping content for Wednesday    
+* Vendor works on reviewing materials    
 
 ## WEDNESDAY 7/15 
 
