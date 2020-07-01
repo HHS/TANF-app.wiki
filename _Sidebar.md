@@ -3,8 +3,11 @@
 * [Agency Background](https://github.com/HHS/TANF-app/wiki/agency-background)
 * [TANF Program](https://github.com/HHS/TANF-app/wiki/TANF-Program)
 * [Current TDRS](https://github.com/HHS/TANF-app/wiki/current-tdrs-system)
-* [Product Strategy](https://github.com/HHS/TANF-app/wiki/Product-strategy)
 * [Glossary](https://github.com/HHS/TANF-app/wiki/Project-Glossary)
+
+# Product Strategy
+* [Product Strategy](https://github.com/HHS/TANF-app/wiki/Product-strategy)
+* Prod-tastic Resources
 
 # User Research
 * [User Types](https://github.com/HHS/TANF-app/wiki/User-types)
