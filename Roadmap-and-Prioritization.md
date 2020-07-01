@@ -10,5 +10,7 @@ For this project, the team is trying to weigh and balance three primary consider
 2. Does it advance the mission?
 3. Is it technically feasible and sound?
 
+![three overlapping circles what users need advance mission feasible to implement](three product considerations.png)
+
 We will use a variety of tools and methods to answer these questions, some of these roll up tidily under one specific consideration, while others help us understand two or even all three considerations. 
 
