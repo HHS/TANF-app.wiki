@@ -7,7 +7,7 @@
 
 # Product Strategy
 * [Product Strategy](https://github.com/HHS/TANF-app/wiki/Product-strategy)
-* Prod-tastic Resources
+* [Prod-tastic Resources](https://github.com/HHS/TANF-app/wiki/Prodtastic-Resources)
 
 # User Research
 * [User Types](https://github.com/HHS/TANF-app/wiki/User-types)
