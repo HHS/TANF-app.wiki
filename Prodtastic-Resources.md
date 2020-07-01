@@ -18,7 +18,7 @@ Prod-tastic is a workshop series created to familiarize the OFA product owner an
 * Product Vision
 * Roadmap
 
-[User Types and Personas](https://docs.google.com/presentation/d/1FQnuKdQEYVpA7Qmf5LVZzCW1DJFBE_NLBFGsggbNFbo/edit#slide=id.g89fb1a8ca0_0_645)
+[User Types + Personas](https://docs.google.com/presentation/d/1FQnuKdQEYVpA7Qmf5LVZzCW1DJFBE_NLBFGsggbNFbo/edit#slide=id.g89fb1a8ca0_0_645)
 * Design Principles
 * What are user types
 * Refine our user types
