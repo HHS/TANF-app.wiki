@@ -15,7 +15,8 @@ Agenda
 ### Contract logistics + getting started
 
 Time: 11:00AM-12:00 PM ET    
-Facilitator: Miatta + Brian + Lauren    
+Facilitator: Miatta + Brian + Lauren 
+   
 Agenda    
 * Overview of partnership between OFA and 18F
 * Contract logistics
@@ -26,7 +27,8 @@ Agenda
 ### OCIO governance overview
 
 Time: 1:00-2:00 PM ET    
-Facilitator: Lauren + Audrey + Tijan    
+Facilitator: Lauren + Audrey + Tijan  
+  
 Agenda    
 * Overview of Software Development Lifecycle process
 * Overview of ATO process
@@ -45,6 +47,7 @@ Agenda
 
 Time: 11:00 AM-12:00 PM ET    
 Facilitator: Lauren    
+
 Agenda    
 * Institutional history and context 
 * Product background 
@@ -53,6 +56,7 @@ Agenda
 
 Time: 12:00-12:30 PM ET    
 Facilitator: Laura    
+
 Agenda    
 * Deliverables
 * QASP
@@ -62,6 +66,7 @@ Agenda
 
 Time: 4:00-5:00 PM ET    
 Facilitator: Vendor    
+
 Possible agenda items    
 * Something like “Hopes & Fears”? 
 
@@ -71,6 +76,7 @@ Possible agenda items
 
 Time: 11:00 AM-12:00 PM ET    
 Facilitator: Christine    
+
 Agenda    
 * What we’ve done so far
 * Product design decisions/considerations
@@ -78,7 +84,8 @@ Agenda
 ### Technical constraints and architectural overview
 
 Time: 1:00-2:00 PM ET    
-Facilitator: Laura    
+Facilitator: Laura  
+  
 Agenda    
 * GitHub
 * CircleCI
