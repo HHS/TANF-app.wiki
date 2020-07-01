@@ -29,6 +29,6 @@
 # How We Work
 * [Team Composition](https://github.com/HHS/TANF-app/wiki/team-composition)
 * [Workflows & Processes](https://github.com/HHS/TANF-app/wiki/workflow-processes)
-* [Communication Tools & Norms](https://github.com/HHS/TANF-app/wiki/Communication-norms)
+* [Communication Norms](https://github.com/HHS/TANF-app/wiki/Communication-norms)
 * [Quality Expectations](https://github.com/HHS/TANF-app/wiki/Quality-expectations)
 * [Acquisition](https://github.com/HHS/TANF-app/wiki/Acquisition)
