@@ -1,8 +1,10 @@
 ## TANF Program Theory of Change
-We used a Theory of Change model to understand what the TANF program is ultimately trying to achieve and how the program activities should lead to that impact. Within these activities, we can see who contributes to and relies on TANF data reporting. 
+We used a Theory of Change model to understand what the TANF program is ultimately trying to achieve and how the program activities should lead to that impact. Within these activities, we can see who contributes to and who relies on TANF data reporting. 
 
 
 ## Product Vision
+The vision about what we're trying to achieve within the scope of this specific project. It answers: What’s the problem? Who’s affected? How are we helping? What’s the outcome? This is our vision:
+
 > OFA will build a new, secure, web-based data reporting system to improve the federal reporting experience for TANF grantees and federal staff. The new system will allow grantees to easily submit accurate data and be confident that they have fulfilled their reporting requirements. This will reduce the burden on all users, improve data quality, inform better policy and programs, and ultimately help low-income families.
 
 ## Project Stakeholders
