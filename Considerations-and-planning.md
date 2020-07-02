@@ -1,7 +1,7 @@
-Like most projects in government, our team is trying to weigh and balance three primary considerations--
-1. What users need
-2. Advance the mission
-3. Feasible to implement
+Like most projects in government, our team is trying to weigh and balance three primary considerations and make sure what we build is...
+1. what users need
+2. advances the mission
+3. feasible to implement
 
 We will use a variety of tools and methods to weigh these considerations. Some of these help us understand one specific consideration, while others help us understand two or even all three considerations. Here are some of these tools and question we have or might use:
 
