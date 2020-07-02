@@ -1,4 +1,3 @@
-## Prioritizing Work
 Like most projects in government, our team is trying to weigh and balance three primary considerations--
 1. What users need
 2. Advance the mission
