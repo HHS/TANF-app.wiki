@@ -16,6 +16,13 @@
 
   
 
-## [CSV FTANF prototype](https://github.com/HHS/TANF-app/https://github.com/HHS/TANF-app/blob/master/ftanf.py)
+## [CSV FTANF prototype](https://github.com/HHS/TANF-app/blob/master/ftanf.py)
 * How was it created? 
+  * Created by OFA and 18F to explore how CSV data could be converted to the flat txt file format. 
 * Current state of development
+  * Initial Excel template and converter script built for Section 3 and Section 4.
+  * Usability tested the Excel template with grantees in Spring 2020.
+  * Paused for now
+
+
+
