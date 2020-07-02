@@ -1,5 +1,7 @@
 ## Product Roadmap
-Our roadmap prioritizes represents our latest thinking about the order in which we’ll tackle the various pieces of the overarching problem. __This roadmap is not a promise--it is just a plan to bridge the strategic vision and to the tackle tasks. The order of these items is likely to change as we discuss options and learn more._
+Our roadmap prioritizes represents our latest thinking about the order in which we’ll tackle the various pieces of the overarching problem. 
+
+**_This roadmap is not a promise. The order of these items is likely to change as we discuss options and learn more._**
 
 Right now, we think the best place to start is just getting getting quality data from grantees to OFA. Down the road, we believe the focus will shift to documenting reporting history and devising insights from grantee data. 
 
