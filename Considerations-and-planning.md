@@ -18,4 +18,4 @@ From here, we use our understanding of the problem to develop a plan for doing b
 * Below that is our Product Roadmap which lays our a sequence of specific 
 * And finally, at the bottom and on the ground is the backlog. That’s the most defined and tangible part of your plan. We’re going to work on that too in the next couple weeks.
 
-![TDRS product four levels of plan](https://github.com/HHS/TANF-app/blob/master/product-strategy-assets/inverted%20product%20strategy%20pyramid.png?raw=true)
+![TDRS product four levels of plan](https://github.com/HHS/TANF-app/blob/master/design-assets/research-artifacts/TDRS%20product%20plan%20at%20four%20levels.png?raw=true)
