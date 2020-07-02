@@ -9,6 +9,9 @@ We will use a variety of tools and methods to weigh these considerations. Some o
 ![three overlapping circles what users need advance mission feasible to implement](https://github.com/HHS/TANF-app/blob/master/product-strategy-assets/three%20product%20considerations.png?raw=true)
 
 From here, we use our understanding of the problem to develop a plan for doing building a solution. The plan has different levels of detail. At the highest level, the plan is very conceptual, and there are a lot of possible ways to achieve those conceptual goals. 
+
+![three considerations lead to the plan](https://github.com/HHS/TANF-app/blob/master/product-strategy-assets/three%20considerations%20to%20strategy%20pyramid.png?raw=true)
+
 * For us, the highest level of the plan is the TANF program goals--what the TANF program is ultimately trying to achieve. 
 * The next level down is slightly more defined and narrowly focused. This is our Product Vision--a statement about what we're trying to achieve within the scope of this specific project. 
 * Below that is our Product Roadmap which lays our a sequence of specific 
