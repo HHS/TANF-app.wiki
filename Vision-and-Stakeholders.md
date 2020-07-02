@@ -1,5 +1,5 @@
 ## TANF Program Theory of Change
-We used a Theory of Change model to understand what the TANF program is ultimately trying to achieve and how the program activities should lead to that impact. Within these activities, we can see who contributes to and relies on TANF data reporting.
+We used a Theory of Change model to understand what the TANF program is ultimately trying to achieve and how the program activities should lead to that impact. Within these activities, we can see who contributes to and relies on TANF data reporting. 
 
 
 ## Product Vision
