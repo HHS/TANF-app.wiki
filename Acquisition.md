@@ -1,8 +1,8 @@
 ## Our Vendor Acquisition Process
 1. Conducted user research and discovery 
 2. Created a [draft RFQ](https://github.com/18F/tdrs-app-rfq) and shared publicly for comments from interested vendors
-3. Sent interested vendors an RFI for examples of their previous user research plans
-4. Finalized [RFQ] and sent to qualified vendors
+3. 
+4.
 
 ## Contracting Officer's Representative (COR)
 
