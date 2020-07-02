@@ -9,7 +9,7 @@ We will use a variety of tools and methods to weigh these considerations. Some o
 
 From here, we use our understanding of the problem to develop a plan for doing building a solution. The plan has different levels of detail. At the highest level, the plan is very conceptual, and there are a lot of possible ways to achieve those conceptual goals. Then the plan narrows to increasing specificity. 
 
-![three considerations lead to the plan](https://github.com/HHS/TANF-app/blob/master/product-strategy-assets/three%20considerations%20to%20strategy%20pyramid.png?raw=true)
+![three considerations lead to the plan](https://github.com/HHS/TANF-app/blob/master/design-assets/research-artifacts/considerations%20to%20the%20plan.png?raw=true)
 
 > Strategy without tactics is just a pipe dream. Tactics without strategy is a nightmare.
 
