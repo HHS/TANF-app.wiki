@@ -5,7 +5,7 @@ Like most projects in government, our team is trying to weigh and balance three 
 
 We will use a variety of tools and methods to weigh these considerations. Some of these help us understand one specific consideration, while others help us understand two or even all three considerations. Here are some of these tools and question we have or might use:
 
-![three overlapping circles what users need advance mission feasible to implement](https://github.com/HHS/TANF-app/blob/master/product-strategy-assets/three%20product%20considerations.png?raw=true)
+![three overlapping circles what users need advance mission feasible to implement](https://github.com/HHS/TANF-app/blob/master/design-assets/research-artifacts/three%20product%20considerations.png?raw=true)
 
 From here, we use our understanding of the problem to develop a plan for doing building a solution. The plan has different levels of detail. At the highest level, the plan is very conceptual, and there are a lot of possible ways to achieve those conceptual goals. Then the plan narrows to increasing specificity. 
 
