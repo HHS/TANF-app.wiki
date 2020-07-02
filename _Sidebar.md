@@ -7,7 +7,7 @@
 
 # Product strategy
 * [Vision and stakeholders](https://github.com/HHS/TANF-app/wiki/Vision-and-Stakeholders)
-* [Roadmap and prioritization](https://github.com/HHS/TANF-app/wiki/Roadmap-and-Prioritization)
+* [Considerations and planning](https://github.com/HHS/TANF-app/wiki/Considerations-and-Planning)
 * [Prodtastic resources](https://github.com/HHS/TANF-app/wiki/Prodtastic-Resources)
 
 # User research
