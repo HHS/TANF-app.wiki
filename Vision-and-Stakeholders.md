@@ -1,6 +1,7 @@
 ## TANF Program Theory of Change
 We used a Theory of Change model to understand what the TANF program is ultimately trying to achieve and how the program activities should lead to that impact. Within these activities, we can see who contributes to and who relies on TANF data reporting. 
 
+![TANF Theory of Change model maps program activities to ultimate impact](https://github.com/HHS/TANF-app/blob/master/design-assets/research-artifacts/TANF%20Theory%20of%20Change.png?raw=true)
 
 ## Product Vision
 The vision about what we're trying to achieve within the scope of this specific project. It answers: What’s the problem? Who’s affected? How are we helping? What’s the outcome? This is our vision:
