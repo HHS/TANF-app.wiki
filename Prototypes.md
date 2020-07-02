@@ -25,4 +25,10 @@
   * Paused for now
 
 
+## Design concepts / mockups
 
+## Error page mock ups
+* How was it created
+  * Design concept in Invision to guide user research conversations about how grantees troubleshoot data errors
+* Current state of development
+  * Exists in Invision
