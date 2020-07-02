@@ -3,7 +3,7 @@
 * Thomas Tran, OFA, data subject matter expert
 * Selena Juneau-Vogel, 18F, team lead & product management consultant
 * Laura Gerhardt, 18F, consulting engineer
-* Christine Bath, 18F, user research + designer consultant
+* Christine Bath, 18F, user research + design consultant
 * Vendor Team TBD
 
 ## Project Supporters
