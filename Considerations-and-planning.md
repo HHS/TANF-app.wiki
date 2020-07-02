@@ -1,21 +1,21 @@
 Like most projects in government, our team is trying to weigh and balance three primary considerations and make sure what we build is...
-1. what users need
-2. advances the mission
-3. feasible to implement
+* what users need
+* advances the mission
+* feasible to implement
 
 We will use a variety of tools and methods to weigh these considerations. Some of these help us understand one specific consideration, while others help us understand two or even all three considerations. Here are some of these tools and question we have or might use:
 
 ![three overlapping circles what users need advance mission feasible to implement](https://github.com/HHS/TANF-app/blob/master/design-assets/research-artifacts/three%20product%20considerations.png?raw=true)
 
-From here, we use our understanding of the problem to develop a plan for doing building a solution. The plan has different levels of detail. At the highest level, the plan is very conceptual, and there are a lot of possible ways to achieve those conceptual goals. Then the plan narrows to increasing specificity. 
+From here, we use our understanding of the considerations to develop a plan for building a solution. The plan has different levels of detail. At the highest level, the plan is very conceptual, and there are a lot of possible ways to achieve those conceptual goals. Then the plan narrows to increasing specificity. 
 
 ![three considerations lead to the plan](https://github.com/HHS/TANF-app/blob/master/design-assets/research-artifacts/considerations%20to%20the%20plan.png?raw=true)
 
-> Strategy without tactics is just a pipe dream. Tactics without strategy is a nightmare.
-
-* For us, the highest level of the plan is the TANF program goals--what the TANF program is ultimately trying to achieve. 
-* The next level down is slightly more defined and narrowly focused. This is our Product Vision--a statement about what we're trying to achieve within the scope of this specific project. 
-* Below that is our Product Roadmap which lays our a sequence of specific 
-* And finally, at the bottom and on the ground is the backlog. That’s the most defined and tangible part of your plan. We’re going to work on that too in the next couple weeks.
+"Strategy without tactics is just a pipe dream. Tactics without strategy is a nightmare."
 
 ![TDRS product four levels of plan](https://github.com/HHS/TANF-app/blob/master/design-assets/research-artifacts/TDRS%20product%20plan%20at%20four%20levels.png?raw=true)
+
+* For us, the highest level of the plan is the TANF program goals--what the TANF program is ultimately trying to achieve. We developed the [TANF Program Theory of Change](https://github.com/HHS/TANF-app/wiki/Vision-and-Stakeholders#tanf-program-theory-of-change) at this level of the plan to help us understand how the new TDRS fits into the program's larger goals.
+* The next level down is slightly more defined and narrowly focused. For this level, we developed our [Product Vision](https://github.com/HHS/TANF-app/wiki/Vision-and-Stakeholders#product-vision)--a statement about what we're trying to achieve within the scope of this specific project. 
+* Below that is our [Product Roadmap](https://github.com/HHS/TANF-app/wiki/Roadmap-and-backlog#product-roadmap) which lays our current thinking about which big areas of work we plan to tackle and in what order. 
+* And finally, at the bottom and on the ground is the [Product Backlog](https://github.com/HHS/TANF-app/wiki/Roadmap-and-backlog#backlog). That’s the most defined and tangible part of our plan--an ever evolving list user stories that deliver value to our users.  
