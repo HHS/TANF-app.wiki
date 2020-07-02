@@ -7,17 +7,14 @@
 * Vendor Team TBD
 
 ## Project Supporters
-* Alexandra Pennington, OFA,  data analysis subject matter expert
 * Yun Song, OFA, data analysis subject matter expert
+* Alexandra Pennington, OFA (on contract from MDRC),  data analysis subject matter expert
 * Susan Golonka, OFA, project executive sponsor
-* Deborah List, OFA, 
+* Deborah List, OFA, project sponsor
 * Dvora Wilensky, OFA, project COR
-* Denise
-* Stan
-* Bethanne Barnes, OPRE director, executive sponsor of data initiatives
-* Kathleen Moore, OPRE, liaison
-* Audrey
-* Penyin Asare, ACF OCIO, project ISSO
+* Denise Edwards, tribal TANF subject matter expert
+* Stan Koutstaal, regional offices and tribal TANF liaison 
+* Kathleen Moore, OPRE, data analysis subject matter expert
 * Miatta Myers, 18F, acquisition consultant
 * Brian Burns, GSA, contracting officer
 * TBD, 18F, COR
