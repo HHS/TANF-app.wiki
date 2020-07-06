@@ -33,10 +33,11 @@ From here, we use our understanding of the considerations to develop a plan for 
 
 
 ### Security
-* **Least privilege**
-* **Minimize access**
-* **Auditable**
-* **Continuous**
+* **Least privilege and minimize access** In order to expose the least amount of data, make sure that users only have access to what they need and not much more.
+
+* **Auditable** Ensure that all actions are logged so that actions can be reviewed to triage issues or security concerns.
+
+* **Continuous** Security is ongoing and new concerns could always arise, so treat security as an ongoing consideration, not a one time event.
 
 
 # Levels of planning
