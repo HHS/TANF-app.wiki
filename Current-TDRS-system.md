@@ -26,27 +26,35 @@ Sample data means they send samples of their caseloads for certain data reports.
 
 ### Types of reports
 
-### Data layouts
-There are [4 data report layouts](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header) that STTs can send to OFA. Which layouts they send depends on if they are submitting sample or universe data. 
+### TANF Data layouts
+There are [4 TANF data report layouts](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header) that STTs can send to OFA. Which layouts are sent depend on if they are submitting sample or universe data. 
 
-Both TANF and SSP-MOE reporting have these four kinds of layouts, though specific elements differ between TANF and SSP-MOE.
-
-Section 1 active reports 
+#### Section 1 active reports 
 case-level records on who's getting benefits
+* [Transmission file layout](https://www.acf.hhs.gov/sites/default/files/ofa/tanf_data_report_section1_10_2008.pdf)
+* [Instructions](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_instr_10_01_2008_tansec1.pdf)
+* [Form](https://www.acf.hhs.gov/ofa/resource/policy/pi-ofa/2008/200809/tanf-acf-pi-2008-07)
 
-Section 2 negative reports 
+#### Section 2 negative reports 
 case-level records on who stopped getting benefits
+* [Transmission file layout](https://www.acf.hhs.gov/sites/default/files/ofa/tanf_data_report_section2.pdf)
+* [Instructions](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_instr_10_02_2007_tansec2.pdf)
+* [Form](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_form_reports_10_1_2008_tansec2.pdf)
 
-Section 3 aggregate report
+#### Section 3 aggregate report
 In total how many people get and stopped getting  benefits.
+* [Transmission file layout](https://www.acf.hhs.gov/sites/default/files/ofa/tanf_data_report_section3.pdf)
+* [Instructions](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_instr_10_02_2007_tansec3.pdf)
+* [Form](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_form_reports_10_1_2008_tansec3.pdf)
 
-Section. 4 stratum report
+#### Section. 4 stratum report
 If sending sample data, a report on the stratum totals. 
-
-OFA also provides instructions detailing how to fill in each field. 
-* [Section 1](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_instr_10_01_2008_tansec1.pdf)
+* [Transmission file layout](https://www.acf.hhs.gov/sites/default/files/ofa/tanf_data_report_section4.pdf)
+* [Instructions](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_instr_10_02_2008_tansec4.pdf)
+* [Form](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_form_reports_10_1_2008_tansec4.pdf)
 
 Additional resources:
+* [Instructions and form templates for all sections](https://www.acf.hhs.gov/ofa/resource/policy/pi-ofa/2008/200809/tanf-acf-pi-2008-07)
 * [Legacy screenshots are in the process map](https://app.mural.co/t/gsa6/m/gsa6/1593114727729/906879aaeb5467c27f0ae3dfbcf5fcfd9cf8ca89)
 * [More about TDRS users](https://github.com/HHS/TANF-app/wiki/User-types)
 
