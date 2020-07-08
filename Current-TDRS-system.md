@@ -14,6 +14,8 @@ For a more detailed view of what we observed through user research, view the [pr
   * Sample v. universe data
   * Blurb about what is in each section and who needs to submit which sections
 
+
+Additional notes:
 * Some bits from RFQ
 * Numbers and types of users 
 * Screenshots
