@@ -69,8 +69,8 @@ Facilitator: Vendor
 
 Agenda    
 * Hopes & Fears
-** Identify limitations
-** Assumptions  
+    -Identify limitations
+    -Assumptions  
 * Balancing ongoing discovery with evaluative research (TBD based on review of TDRS research artifacts)
 * Discuss planned research and dev approach
 * Recruitment for user research
