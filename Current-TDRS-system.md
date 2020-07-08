@@ -42,13 +42,11 @@ In total how many people get and stopped getting  benefits.
 Section. 4 stratum report
 If sending sample data, a report on the stratum totals. 
 
+OFA also provides instructions detailing how to fill in each field. 
+* [Section 1](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_instr_10_01_2008_tansec1.pdf)
 
-
-Additional notes:
-* Some bits from RFQ
-* Numbers and types of users 
-* Screenshots
-* Links to instruction PDFs
-* Links to user research
+Additional resources:
+* [Legacy screenshots are in the process map](https://app.mural.co/t/gsa6/m/gsa6/1593114727729/906879aaeb5467c27f0ae3dfbcf5fcfd9cf8ca89)
+* [More about TDRS users](https://github.com/HHS/TANF-app/wiki/User-types)
 
 
