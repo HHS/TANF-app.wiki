@@ -107,21 +107,32 @@ Agenda
 Time: 11:00 AM - 12:00 PM ET    
 Facilitator: Vendor 
    
-Possible agenda items    
+Agenda   
 * OFA + 18F how we’ve been working so far
 * Team roles
-* Agile expectations 
+* Agile expectations
+    * User story points
+    * Acceptance Criteria
+    * Definition of Done
+    * Task handoffs 
 * How do we know when we’re done?
 * Team chartering
 * Ceremony + meeting scheduling
-* Exact agenda set by Vendor
+* How do we work in GitHub
+    * Workflow and processes
+*Tools we will use for design, development, TDRS product management, and team communication
+
 
 ### Open working session 
 
 Time: 2:00-3:00 PM ET    
 Facilitator: Vendor
     
-Possible agenda items    
-* Where should we start next week?
-* Is there anything we agreed on this week that we want to share with other stakeholders?
-* Exact agenda set by Vendor
+Agenda    
+* Ice breaker activity
+* Establish team norms
+* Demo HMDA tool
+    * Gather feedback on what works vs what is a big no-no
+* Discuss key performance indicators
+* Ad hoc questions
+
