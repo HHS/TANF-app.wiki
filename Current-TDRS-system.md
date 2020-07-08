@@ -14,6 +14,35 @@ For a more detailed view of what we observed through user research, view the [pr
   * Sample v. universe data
   * Blurb about what is in each section and who needs to submit which sections
 
+## Types of data
+
+### Universe vs Sample
+STTs can send either universe or sample data to OFA. The split is about 50/50 among STTs.
+
+Universe data means they send all of their caseload data to OFA when reporting actives and negatives.
+
+Sample data means they send samples of their caseloads for certain data reports. 
+
+### Types of reports
+
+### Data layouts
+There are [4 data report layouts](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header) that STTs can send to OFA. Which layouts they send depends on if they are submitting sample or universe data. 
+
+Both TANF and SSP-MOE reporting have these four kinds of layouts, though specific elements differ between TANF and SSP-MOE.
+
+Section 1 active reports 
+case-level records on who's getting benefits
+
+Section 2 negative reports 
+case-level records on who stopped getting benefits
+
+Section 3 aggregate report
+In total how many people get and stopped getting  benefits.
+
+Section. 4 stratum report
+If sending sample data, a report on the stratum totals. 
+
+
 
 Additional notes:
 * Some bits from RFQ
