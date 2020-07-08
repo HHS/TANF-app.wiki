@@ -1,7 +1,7 @@
 OFA's TANF grantees submit data to TDRS that they are legislatively-mandated to report. OFA then aggregates the data and uses it for descriptive analyses and program accountability, most notably through the work participation rate calculations. Work participation rates measure the degree to which families receiving TANF assistance are engaged in work activities specified under federal law. States, territories, and tribes must meet both an overall work participation rate and a two-parent work participation rate or be subject to a financial penalty. 
 
 The existing system was developed in the late 1990s with only minor updates in the past 20 years.
-The TANF grantees usually generate their data in one of the following  ways (review information about the incoming data format):
+The TANF grantees usually generate their data in one of the following  ways (review [information about the incoming data format](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header)):
 * Using a legacy tool (ftanf.exe) that exports files in a special text format 
 * Using their own software to export the data
 * Emailing their data to an OFA staff member to be entered for them  
