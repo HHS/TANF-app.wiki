@@ -35,7 +35,9 @@ Universe data means they send all of their caseload data to OFA when reporting a
 Sample data means they send samples of their caseloads for certain data reports. 
 
 ## Data layouts
-Both TANF and SSP-MOE reports have [four data layouts](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header), though specific elements differ between TANF and SSP-MOE. Which layouts they send depends on if they are submitting sample or universe data. 
+TANF and SSP-MOE reports each have [four data layouts](https://www.acf.hhs.gov/ofa/resource/tanfedit/index#transmission-file-header). Which layouts a STT sends depends on if they are submitting sample or universe data. 
+
+The layouts between TANF and SSP-MOE are similar, but not identical. 
 
 ### TANF
 
