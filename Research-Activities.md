@@ -40,6 +40,7 @@ Internally, we also wanted to:
 
 **Updated artifacts**
 * We updated [our stakeholder map](https://github.com/HHS/TANF-app/wiki/Product-Strategy#project-stakeholders) and [user personas](https://github.com/HHS/TANF-app/wiki/User-types).
+* We [created an updated process map](https://github.com/HHS/TANF-app/wiki/current-tdrs-system) to show how STTs submit data to OFA.
 
 
 ## Fall 2019 - Discovery
