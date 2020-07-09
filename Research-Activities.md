@@ -1,4 +1,4 @@
-## Spring 2020 - Digging into the local experience
+## 2020 Spring - Digging into the local experience
 ### Approach
 Our next round of research centered on getting a more detailed understanding of what STTs’ staff experience when submitting TANF data to OFA and exploring their use of sunsetted legacy tools (the fTANF.exe application and the TDRS Extranet).
 
@@ -43,7 +43,7 @@ Internally, we also wanted to:
 * We [created an updated process map](https://github.com/HHS/TANF-app/wiki/current-tdrs-system) to show how STTs submit data to OFA.
 * Research findings contributed to [our roadmap and initial backlog](https://github.com/HHS/TANF-app/wiki/Roadmap-and-backlog).
 
-## Fall 2019 - Discovery
+## 2019 Fall - Discovery
 ### Approach
 As a part of 18Fs’ initial discovery research, we...
 * Interviewed stakeholders across the Office of Family Assistance (OFA), as well as states, tribes, and territories (STT), to better understand their needs and perspectives.
@@ -51,6 +51,8 @@ As a part of 18Fs’ initial discovery research, we...
 * Conducted background and technical research.
 
 ### Findings
+[Findings report](https://docs.google.com/presentation/d/1usagsVAdFQNCuhF9_qVp7qFT5EAT8g5LkYi7iU7Ohb8/edit#slide=id.g7605491613_1_1490)
+
 Our key findings from user research included...
 * Improved data validation would have the most immediate and long-lasting impact on OFA’s work. 
 * The current data reporting system requires significant labor from STTs without offering them anything in return. This is more true than ever now that the extranet has been retired.
