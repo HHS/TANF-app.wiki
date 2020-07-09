@@ -38,7 +38,7 @@ Internally, we also wanted to:
 * There were unfamiliar fields and layouts in the XLS template
 * Seeing why errors happen and getting training on data rules is appreciated, but more detail is needed on where errors are happening
 
-**Updated artifacts**
+**How we used this research**
 * We updated [our stakeholder map](https://github.com/HHS/TANF-app/wiki/Product-Strategy#project-stakeholders) and [user personas](https://github.com/HHS/TANF-app/wiki/User-types).
 * We [created an updated process map](https://github.com/HHS/TANF-app/wiki/current-tdrs-system) to show how STTs submit data to OFA.
 * Research findings contributed to [our roadmap and initial backlog](https://github.com/HHS/TANF-app/wiki/Roadmap-and-backlog).
@@ -63,3 +63,7 @@ We also identified these preliminary user groups that would be served by a new T
 * **OFA analyst**: OFA staff who review, analyze, and report on grantee data submitted through TDRS.
 * **Grantee program director**: Manages grantee admins and trains them on how to submit data to OFA.
 * **OFA program director**: Responsible for reporting about the TANF program to Congress and other stakeholders. They also manage permissions to the TDRS system.
+
+**How we used this research**
+* This helped inform our RFQ so that we could hire a vendor to take on this work.
+* Findings and architecture recommendations informed our initial coded prototype.
