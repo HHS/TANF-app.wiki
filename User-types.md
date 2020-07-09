@@ -17,6 +17,7 @@ There are a number of factors that affect the experience of a STT data prepper (
 - If they're a tribal grantee 
 - If they submit sample or universal data
 - If TANF is administered by counties or the state
+- If they have an integrated eligibility system
 - Their availability to staff and technical resources
 
 ### STT program directors
