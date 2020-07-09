@@ -43,7 +43,7 @@ Both TANF and SSP-MOE reports have [four data layouts](https://www.acf.hhs.gov/o
 Case-level records on who's getting benefits through TANF
 * [Transmission file layout](https://www.acf.hhs.gov/sites/default/files/ofa/tanf_data_report_section1_10_2008.pdf)
 * [Instructions](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_instr_10_01_2008_tansec1.pdf)
-* [Form](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_instr_10_01_2008_tansec1.pdf)
+* [Form](https://www.acf.hhs.gov/sites/default/files/ofa/tdrs_form_reports_10_1_2008_tansec1.pdf)
 
 #### Section 2 negative report
 Case-level records on who stopped getting benefits through TANF
