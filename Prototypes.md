@@ -20,7 +20,7 @@
 * How was it created? 
   * Created by OFA and 18F to explore how CSV data could be converted to the flat txt file format. 
 * Current state of development
-  * Initial Excel template and converter script built for Section 3 and Section 4.
+  * Initial Excel template and converter script built for [Section 3](https://drive.google.com/drive/folders/18EQ_pQLV257YELWgRg86k9DJRy8ToxFT) and Section 4.
   * Usability tested the Excel template with grantees in Spring 2020.
   * Paused for now
 
