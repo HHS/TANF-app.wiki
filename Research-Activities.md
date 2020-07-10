@@ -43,6 +43,23 @@ Internally, we also wanted to:
 * We [created an updated process map](https://github.com/HHS/TANF-app/wiki/current-tdrs-system) to show how STTs submit data to OFA.
 * Research findings contributed to [our roadmap and initial backlog](https://github.com/HHS/TANF-app/wiki/Roadmap-and-backlog).
 
+## 2020 March - Data entry design studio
+### Approach
+We wanted to capture the OFA data team's ideas about what a future TDRS could look like. We...
+* Focused on what a manual data input UI could look like
+* Asked each team member to spend 5 minutes sketching out their ideas, and then walking the group through them
+
+### Findings
+[Design studio mural](https://app.mural.co/t/gsa6/m/gsa6/1584630282345/3231f53b89fe9cfb67b89aab9f3bde4c32676e81)
+
+Insights included:
+* We discussed how information flows between data layouts and how a future system could help check data across sections and perhaps even help populate data. 
+  * For example, Section 3 aggregate data is derived from Section 1 active report and Section 2 negative report.
+  * Or, checking to see if duplicate records exist between Section 1 active report and Section 2 negative report.
+* Also talked about how being able to check against data already within the system could be helpful for OFA to see changes, and perhaps could help STT prepare reports.
+* Discussion around how tools like dropdowns and in-form validation could help prevent errors early; current system is free text for all inputs.
+* Discussion around more conversational, plain language guidance for identifying and resolving errors. 
+
 ## 2019 Fall - Discovery
 ### Approach
 As a part of 18Fs’ initial discovery research, we...
