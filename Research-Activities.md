@@ -1,5 +1,5 @@
-## 2020 Spring - Digging into the local experience
-### Approach
+# 2020 Spring - Digging into the local experience
+## Approach
 Our next round of research centered on getting a more detailed understanding of what STTs’ staff experience when submitting TANF data to OFA and exploring their use of sunsetted legacy tools (the fTANF.exe application and the TDRS Extranet).
 
 Our goals in talking to STTs were to...
@@ -15,7 +15,7 @@ Internally, we also wanted to:
 * Document what an iterative usability testing process could look like.
 * Identify barriers to iterative research before a vendor comes on board.
 
-### Findings
+## Findings
 [Research plan and full findings here](https://github.com/HHS/TANF-app/wiki/2020,-Spring:-Understanding-the-local-experience)
 
 **About the data submission process**
@@ -43,13 +43,13 @@ Internally, we also wanted to:
 * We [created an updated process map](https://github.com/HHS/TANF-app/wiki/current-tdrs-system) to show how STTs submit data to OFA.
 * Research findings contributed to [our roadmap and initial backlog](https://github.com/HHS/TANF-app/wiki/Roadmap-and-backlog).
 
-## 2020 March - Data entry design studio
-### Approach
+# 2020 March - Data entry design studio
+## Approach
 We wanted to capture the OFA data team's ideas about what a future TDRS could look like. We...
 * Focused on what a manual data input UI could look like
 * Asked each team member to spend 5 minutes sketching out their ideas, and then walking the group through them
 
-### Findings
+## Findings
 [Design studio mural](https://app.mural.co/t/gsa6/m/gsa6/1584630282345/3231f53b89fe9cfb67b89aab9f3bde4c32676e81)
 
 Insights included:
@@ -60,14 +60,14 @@ Insights included:
 * Discussion around how tools like dropdowns and in-form validation could help prevent errors early; current system is free text for all inputs.
 * Discussion around more conversational, plain language guidance for identifying and resolving errors. 
 
-## 2019 Fall - Discovery
-### Approach
+# 2019 Fall - Discovery
+## Approach
 As a part of 18Fs’ initial discovery research, we...
 * Interviewed stakeholders across the Office of Family Assistance (OFA), as well as states, tribes, and territories (STT), to better understand their needs and perspectives.
 * Mapped processes to better understand the data reporting system holistically.
 * Conducted background and technical research.
 
-### Findings
+## Findings
 [Findings report](https://docs.google.com/presentation/d/1usagsVAdFQNCuhF9_qVp7qFT5EAT8g5LkYi7iU7Ohb8/edit#slide=id.g7605491613_1_1490)
 
 Our key findings from user research included...
