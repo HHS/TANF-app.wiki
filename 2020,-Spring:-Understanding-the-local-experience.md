@@ -76,6 +76,11 @@ Raw notes from interviews were synthesized in Mural with the OFA data division. 
 * [There were unfamiliar fields and layouts in the XLS template](#there-were-unfamiliar-fields-and-layouts-in-the-xls-template)
 * [Seeing why errors happen and getting training on data rules is appreciated, but more detail is needed on where errors are happening](#seeing-why-errors-happen-and-getting-training-on-data-rules-is-appreciated-but-more-detail-is-needed-on-where-errors-are-happening)
 
+**Resulting artifacts**
+* We updated [our stakeholder map](https://github.com/HHS/TANF-app/wiki/Product-Strategy#project-stakeholders) and [user personas](https://github.com/HHS/TANF-app/wiki/User-types).
+* We [created an updated process map](https://github.com/HHS/TANF-app/wiki/current-tdrs-system) to show how STTs submit data to OFA.
+* Research findings contributed to [our roadmap and initial backlog](https://github.com/HHS/TANF-app/wiki/Roadmap-and-backlog).
+
 ## About the data submission process
 
 ### There isn’t shared language between OFA and STTs on TANF data concepts and tools
