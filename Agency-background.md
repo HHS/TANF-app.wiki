@@ -5,6 +5,6 @@
     * **OCIO = Office of the Chief Information Officer** = An office that oversees ACF tech
     * **OPRE = Division of Data and Improvement** = An office that focuses on increasing the quality, usefulness, sharing, and analysis of data to improve ACF programs and program participants’ outcomes
     * **OFA = Office of Family Assistance** = An office that administers a group of programs
-      * **TANF = Temporary Assistance to Needy Families** = A program that administers block grants to states, tribes, and territories to help needy families. No one actually "works in TANF," it’s not an entity but an initiative.
+      * **TANF = Temporary Assistance for Needy Families** = A program that administers block grants to states, tribes, and territories to help needy families. No one actually "works in TANF," it’s not an entity but an initiative.
         * **TDRS = TANF Data Reporting System** = A product for managing data from TANF grantees
    
