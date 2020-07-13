@@ -65,7 +65,7 @@ Agenda
 ### Some kind of assumptions/risks activity
 
 Time: 4:00-5:00 PM ET    
-Facilitator: Vendor    
+Facilitator: Raft    
 
 Agenda    
 * Hopes & Fears
@@ -105,7 +105,7 @@ Agenda
 ### How do we want to work?
 
 Time: 11:00 AM - 12:00 PM ET    
-Facilitator: Vendor 
+Facilitator: Raft 
    
 Agenda   
 * OFA + 18F how we’ve been working so far
@@ -126,7 +126,7 @@ Agenda
 ### Open working session 
 
 Time: 2:00-3:00 PM ET    
-Facilitator: Vendor
+Facilitator: Raft
     
 Agenda    
 * Ice breaker activity
