@@ -1,4 +1,4 @@
-**477 tribes** Tribes can enroll in a [477 plan](https://www.bia.gov/sites/bia.gov/files/assets/as-ia/ieed/Primer%20on%20Economic%20Development%20and%20477%20508%20Compliant_508.pdf) to streamline their federal reporting requirements.
+**477 tribes** - Tribes can enroll in a [477 plan](https://www.bia.gov/sites/bia.gov/files/assets/as-ia/ieed/Primer%20on%20Economic%20Development%20and%20477%20508%20Compliant_508.pdf) to streamline their federal reporting requirements.
 
 **Administration for Children and Families (ACH)** - An operating division of the Department of Health & Human Services.
 
@@ -10,9 +10,9 @@ behalf of the United States Government. As the Government's agent, only COs may 
 modify, or terminate a contract. There is a need for Contracting Officers both domestically and
 overseas depending on the agency. 
 
-**Contracting Officer's Representative (COR)** Contracting officer representative is a federal employee designated in writing by a contracting officer to act as the contracting officer’s representative in monitoring and administering specified aspects of contractor performance after award of a contract or order. This project has two CORs--one from OFA and one from GSA. Breakdown of our [COR's responsibilities](https://github.com/HHS/TANF-app/wiki/Acquisition). 
+**Contracting Officer's Representative (COR)** - Contracting officer representative is a federal employee designated in writing by a contracting officer to act as the contracting officer’s representative in monitoring and administering specified aspects of contractor performance after award of a contract or order. This project has two CORs--one from OFA and one from GSA. Breakdown of our [COR's responsibilities](https://github.com/HHS/TANF-app/wiki/Acquisition). 
 
-**Data reports** aka "Section 1/2/3/4 data" these terms refer to the type of data STTs submit to OFA. There are four types of data reports that STTs can submit. When sending universal data, STTs submit Section 1, 2, and 3 data reports based on the entire case load. When sending sampled data, states and territories submit Section 1 and 2 data reports based on sampled cases, Section 3 based on the entire case load, and Section 4 to report the stratum counts. About half of states and territories submit sampled data. OFA staff typically refer to specific data reports by their section number (Section 1, Section 3), while some STTs often use other terms (Disagg, actives, negatives).
+**Data reports** - aka "Section 1/2/3/4 data" these terms refer to the type of data STTs submit to OFA. There are four types of data reports that STTs can submit. When sending universal data, STTs submit Section 1, 2, and 3 data reports based on the entire case load. When sending sampled data, states and territories submit Section 1 and 2 data reports based on sampled cases, Section 3 based on the entire case load, and Section 4 to report the stratum counts. About half of states and territories submit sampled data. OFA staff typically refer to specific data reports by their section number (Section 1, Section 3), while some STTs often use other terms (Disagg, actives, negatives).
 
 **Extranet** - aka "TDRS Extranet" was a website where STTs could submit Section 3 aggregate data and Section 4 stratum reports through a web form. The TDRS extranet also allowed STTs and regional program specialists to view the data that had been accepted into the OFA system. The extranet is no longer available.
 
@@ -24,7 +24,7 @@ overseas depending on the agency.
 
 **Information System Security Officer (ISSO)** - representative from the OCIO office to help ensure the security and compliance of information systems including for the TDRS system.
 
-**Integrated Eligibility System** State or tribe administered human services system that verifies eligibility and manages cases for multiple programs.
+**Integrated Eligibility System** - State or tribe administered human services system that verifies eligibility and manages cases for multiple programs.
 
 **Office of the Chief Information Officer (OCIO)** - An office that oversees ACF information technology
 
@@ -40,7 +40,7 @@ overseas depending on the agency.
 
 **Temporary Assistance for Needy Families (TANF)** - A program that provides block grants to states, tribes, and territories to help low-income families achieve self-sufficiency. 
 
-**Work Verification Plan** STTs submit [Work Verification plans](https://www.acf.hhs.gov/ofa/resource/data-reports/verification/work-verification-plan-guide) to HHS that detail how they track work in their locality and how they process this information.
+**Work Verification Plan** - STTs submit [Work Verification plans](https://www.acf.hhs.gov/ofa/resource/data-reports/verification/work-verification-plan-guide) to HHS that detail how they track work in their locality and how they process this information.
 
 
 
