@@ -219,6 +219,7 @@ Data submitters often need to verify the status of their transmission, but aren�
 
 * “I never received something that I got back that [said] you’ve received your transmission. I need that for my auditor. Otherwise, I'm invisible to my office, until we get a notice that says we're getting a penalty.” 
 * “[It] would be nice to look to see what info you have for that specific quarter because we’re always sending updates and I don’t always know which updates were sent...Maybe IT put in wrong info and you have something totally wrong in the system. It’s not until [OFA data team member] sends the monthly feedback reports that we can check and see if you have the right info or not. [It would be] good to check at our own leisure”.
+
 OFA regional program specialists also need this information to help their grantees. As one regional program specialist said: 
 * “I can’t tell what they submit... Before I didn’t have any idea if they submitted unless [OFA data team member] said there was a problem... Now, when they submit data, they have to send a screenshot to me and [OFA data team members] to show they submitted.”
 
