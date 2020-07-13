@@ -3,6 +3,8 @@ We used a Theory of Change model to understand what the TANF program is ultimate
 
 ![TANF Theory of Change model maps program activities to ultimate impact](https://github.com/HHS/TANF-app/blob/master/design-assets/research-artifacts/TANF%20Theory%20of%20Change.png?raw=true)
 
+We may adjust the [Theory of Change](https://app.mural.co/t/officeoffamilyassistance2744/m/gsa6/1591840529923/e32ad1cccedbaaa6a77e95ddfd9339a8f7a2a37d) as we understand dependencies more. 
+
 ## Product Vision
 The vision about what we're trying to achieve within the scope of this specific project. It answers: What’s the problem? Who’s affected? How are we helping? What’s the outcome? This is our vision:
 
