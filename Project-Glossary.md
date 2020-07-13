@@ -1,6 +1,6 @@
-**477 tribes** Tribes call enroll in a [477 plan](https://www.bia.gov/sites/bia.gov/files/assets/as-ia/ieed/Primer%20on%20Economic%20Development%20and%20477%20508%20Compliant_508.pdf) to streamline their federal reporting requirements.
+**477 tribes** Tribes can enroll in a [477 plan](https://www.bia.gov/sites/bia.gov/files/assets/as-ia/ieed/Primer%20on%20Economic%20Development%20and%20477%20508%20Compliant_508.pdf) to streamline their federal reporting requirements.
 
-**Administration for Children and Families (ACH)** - A division of the Health & Human Services agency.
+**Administration for Children and Families (ACH)** - An operating division of the Department of Health & Human Services.
 
 **Authority to Operate (ATO)** - The approval to permit an information system to store and process federal information. This approval is granted following a risk-management and compliance assessment process.
 
@@ -18,7 +18,7 @@ overseas depending on the agency.
 
 **Flat file** - aka “fTANF files”, “the fTANF format”, “txt files”, “file layouts”, “transmission files” all these usually refer to data formatted according to the special file format currently accepted by TDRS. This is a txt file format that is not human readable, and required data to be in a specific character order. More detail is available on the ACF website.  
 
-**US Department of Health & Human Services (HHS)** - A Cabinet level federal agency responsible of which the Administration of Children and Families is part.
+**US Department of Health & Human Services (HHS)** - A Cabinet-level federal department whose mission it is to enhance and protect the health and well-being of all Americans. The Administration of Children and Families is a part.
 
 **fTANF.exe** - aka “fTANF”, “the executables”, “the grid” all refer to a desktop application that STTs could download to prepare flat data files that could then be exported and submitted to OFA. fTANF.exe can prepare all sections of data, and data could be entered by importing a flat file or manually inputting values. The application is no longer supported and doesn’t work on newer versions of Windows, but many STTs still use it on older machines.
 
@@ -26,9 +26,9 @@ overseas depending on the agency.
 
 **Integrated Eligibility System** State or tribe administered human services system that verifies eligibility and manages cases for multiple programs.
 
-**Office of the Chief Information Officer (OCIO)** - An office that oversees ACF technology
+**Office of the Chief Information Officer (OCIO)** - An office that oversees ACF information technology
 
-**Office of Family Assistance (OFA)** - An office within ACF that administerskey federal grant programs, including Temporary Assistance for Needy Families (TANF), Tribal programs, Healthy Marriage and Responsible Fatherhood, and Health Profession Opportunity Grants.
+**Office of Family Assistance (OFA)** - An office within ACF that administers key federal grant programs, including Temporary Assistance for Needy Families (TANF), Tribal programs, Healthy Marriage and Responsible Fatherhood, and Health Profession Opportunity Grants.
 
 **Division of Data and Improvement (OPRE)** - An office that focuses on increasing the quality, usefulness, sharing, and analysis of data to improve ACF programs and program participants’ outcomes
 
@@ -38,7 +38,7 @@ overseas depending on the agency.
 
 **TANF Data Reporting System (TDRS)** - The system used to collect, store, and access TANF data from STTs.
 
-**Temporary Assistance for Needy Families (TANF)** - A program that provides block grants to states, tribes, and territories to help needy families. No one actually "works in TANF," it’s not an entity but an initiative.
+**Temporary Assistance for Needy Families (TANF)** - A program that provides block grants to states, tribes, and territories to help low-income families achieve self-sufficiency. 
 
 **Work Verification Plan** STTs submit [Work Verification plans](https://www.acf.hhs.gov/ofa/resource/data-reports/verification/work-verification-plan-guide) to HHS that detail how they track work in their locality and how they process this information.
 
