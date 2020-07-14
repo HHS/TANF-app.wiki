@@ -22,7 +22,7 @@
 
 
 ### 18F COR
-[18F COR Delegation Letter - coming soon]
+[18F COR Delegation Letter] (https://github.com/HHS/TANF-app/blob/main/docs/COR%20Delegation%20Robert%20Jolly.pdf)
 
 - Approve invoices
 - Initiate and finalize the annual contractor performance assessment
