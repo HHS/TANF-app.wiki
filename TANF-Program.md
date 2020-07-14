@@ -13,4 +13,4 @@ States can use their money for a wide variety of programs and services as long a
 
 In order to receive their full federal block grant, states must meet a maintenance-of-effort (MOE) requirement, which means they must maintain state expenditures for “eligible families” to receive benefits and services related to TANF purposes in an amount equal to a percentage of historic levels. The federal government's contribution of $16.5 billion plus the state’s MOEs total approximately $30 billion annually. 
 
-For more information about the TANF program and how the money is used, listen to [this six part Marketplace podcast series](https://www.marketplace.org/shows/the-uncertain-hour/2016/).
+For more background about the TANF program and how the money is used, listen to [this six part Marketplace podcast series](https://www.marketplace.org/shows/the-uncertain-hour/2016/).
