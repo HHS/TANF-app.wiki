@@ -8,7 +8,7 @@
 ## Contracting Officer's Representative (COR)
 
 ### OFA COR 
-[OFA COR Delegation Letter - coming soon]
+[OFA COR Delegation Letter] (https://github.com/HHS/TANF-app/blob/main/COR_Delegation_Dvora_Wilensky.pdf)
 
 - Inspect deliverables against QASP (with the Product Owner and Tech Lead)
 - Monitor contractor performance (with the Product Owner and Tech Lead)
