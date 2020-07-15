@@ -70,7 +70,9 @@ Facilitator: Raft
 Agenda    
 * Hopes & Fears
     * Identify limitations
-    * Assumptions  
+    * Assumptions
+* Demo HMDA tool
+    * Gather feedback on what works vs what is a big no-no
 * Balancing ongoing discovery with evaluative research (TBD based on review of TDRS research artifacts)
 * Discuss planned research and dev approach
 * Recruitment for user research
@@ -131,8 +133,6 @@ Facilitator: Raft
 Agenda    
 * Ice breaker activity
 * Establish team norms
-* Demo HMDA tool
-    * Gather feedback on what works vs what is a big no-no
 * Discuss key performance indicators
 * Ad hoc questions
 
