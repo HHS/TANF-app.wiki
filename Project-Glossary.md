@@ -24,7 +24,7 @@ overseas depending on the agency.
 
 **Integrated Eligibility System** - State or tribe administered human services system that verifies eligibility and manages cases for multiple programs.
 
-**(MOE)
+**(MOE)**
 
 **Office of the Chief Information Officer (OCIO)** - An office that oversees ACF information technology
 
