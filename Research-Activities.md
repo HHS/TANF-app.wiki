@@ -68,7 +68,7 @@ As a part of 18Fs’ initial discovery research, we...
 * Conducted background and technical research.
 
 ## Findings
-[Findings report](https://teams.microsoft.com/l/file/B43EDF90-FC01-41C9-8E9C-89EC36E07189?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=pptx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FTeam%20Meetings%20%2B%20Presentations%2F2019%20December%20Interim%20Report%20%2B%20DC%20Visit%2F2019.12.18%20TDRS%20recommendations%20and%20next%20steps%20-%20presentation.pptx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)
+[Findings report](https://teams.microsoft.com/l/file/B43EDF90-FC01-41C9-8E9C-89EC36E07189?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=pptx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FTeam%20Meetings%20%2B%20Presentations%2F2019%20December%20Interim%20Report%20%2B%20DC%20Visit%2F2019.12.18%20TDRS%20recommendations%20and%20next%20steps%20-%20presentation.pptx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒
 
 Our key findings from user research included...
 * Improved data validation would have the most immediate and long-lasting impact on OFA’s work. 
