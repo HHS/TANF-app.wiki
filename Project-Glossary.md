@@ -4,6 +4,8 @@
 
 **Authority to Operate (ATO)** - The approval to permit an information system to store and process federal information. This approval is granted following a risk-management and compliance assessment process.
 
+**Block grants** - $16.5 billion of TANF funding given to states to distribute to their qualified citizens
+
 **Contracting Officer (CO)** - A Contracting Officer (CO) is a person who can bind the Federal Government of the United
 States to a contract. Contracting Officers hold a warrant that allows them to negotiate on
 behalf of the United States Government. As the Government's agent, only COs may execute,
@@ -24,7 +26,7 @@ overseas depending on the agency.
 
 **Integrated Eligibility System** - State or tribe administered human services system that verifies eligibility and manages cases for multiple programs.
 
-**(MOE)**
+**Maintenance-of-Effort (MOE) funding** - Basically the funds provided by states to match the block grants they receive from OFA. Apx $15b. 
 
 **Office of the Chief Information Officer (OCIO)** - An office that oversees ACF information technology
 
