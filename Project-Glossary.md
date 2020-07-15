@@ -24,19 +24,27 @@ overseas depending on the agency.
 
 **Integrated Eligibility System** - State or tribe administered human services system that verifies eligibility and manages cases for multiple programs.
 
+**(MOE)
+
 **Office of the Chief Information Officer (OCIO)** - An office that oversees ACF information technology
 
 **Office of Family Assistance (OFA)** - An office within ACF that administers key federal grant programs, including Temporary Assistance for Needy Families (TANF), Tribal programs, Healthy Marriage and Responsible Fatherhood, and Health Profession Opportunity Grants.
 
 **Office of Planning, Research, and Evaluation (OPRE)** - An ACF office that focuses on increasing the quality, usefulness, sharing, and analysis of data to improve ACF programs and program participants’ outcomes. Sibling to OFA.
 
+**Sample data** -
+
 **Software Development Lifecycle (SDLC)** - ACF OCIO's software governance framework designates how the TDRS system will undergo a risk-management assessment and receive an Authority to Operate (ATO).
+
+**State Funded Program (SFP)** - 
 
 **States, Tribes, and Territories (STT)** - aka "grantees" who receive block grants from OFA for TANF cash assistance that they then distribute to families in their jurisdiction, as well as other activities that meet a TANF purpose. Territories: Guam, the U.S. Virgin Islands, and Puerto Rico. Currently 75 federally-recognized American Indian tribes and Alaska Native organizations may elect to operate their own TANF programs.
 
 **TANF Data Reporting System (TDRS)** - The system used to collect, store, and access TANF data from STTs.
 
 **Temporary Assistance for Needy Families (TANF)** - A program that provides block grants to states, tribes, and territories to help low-income families achieve self-sufficiency. 
+
+**Universe data** -
 
 **US Department of Health & Human Services (HHS)** - A Cabinet-level federal department whose mission it is to enhance and protect the health and well-being of all Americans. The Administration of Children and Families is a part.
 
