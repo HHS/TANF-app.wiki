@@ -20,7 +20,7 @@
 * How was it created? 
   * Created by OFA and 18F to explore how CSV data could be converted to the flat txt file format. 
 * Current state of development
-  * Initial Excel template and converter script built for [Section 3](https://drive.google.com/drive/folders/18EQ_pQLV257YELWgRg86k9DJRy8ToxFT) and Section 4.
+  * Initial Excel template and converter script built for [Section 3](https://teams.microsoft.com/l/file/972DF490-7C3B-49F1-B086-890C4F8B0E6C?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=xlsx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2F2020%20Spring%20local%20experience%20research%2FExcel%20templates%20to%20test%2FFTANF%20Section%203.xlsx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒 and Section 4.
   * Usability tested the Excel template with grantees in Spring 2020.
   * Paused for now
 
