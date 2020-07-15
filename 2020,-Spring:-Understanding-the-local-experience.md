@@ -10,7 +10,7 @@ Our goals for this research were to:
 * Document how OFA instructions are used by STTs, and how changes to those instructions would affect them and their systems.
 * Identify STTs' own data reporting needs and document how they are currently accomplished.
 
-[Full research plan](https://docs.google.com/document/d/1pOLXHcDOQ9xOxng_OgEM33ozh0d5w3C_5jh3kIxPAIs/edit#)
+[Full research plan](https://teams.microsoft.com/l/file/A476F16D-98EB-4E62-82C8-1C6200ACE49D?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=docx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2F2020%20Spring%20local%20experience%20research%2FResearch%20Plan%20-%20Spring%202020.docx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒
 
 # Who we talked to
 We wanted to talk to those who rely most on sunsetting TDRS tools so that we could understand their processes and experiences. We worked with regional program staff to recruit:
@@ -30,13 +30,13 @@ By the tools they use
 
 # What we tested
 
-[Research protocol and outreach for testing the xls prototype](https://docs.google.com/document/d/1pOLXHcDOQ9xOxng_OgEM33ozh0d5w3C_5jh3kIxPAIs/edit#)
+[Research protocol and outreach for testing the xls prototype](https://teams.microsoft.com/l/file/48BE6A88-C680-47E8-A66F-4F7A9CD37005?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=docx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2F2020%20Spring%20local%20experience%20research%2F2020.03.27%20-%20Interview%20protocol%20for%20xls.docx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒
 
-[Research protocol for ftanf.exe deep dives](https://docs.google.com/document/d/1TXW9QWO-VQfkqe21LUsbPSg7wHJgsAhWAJRi5bVjOSQ/edit)
+[Research protocol for ftanf.exe deep dives](https://teams.microsoft.com/l/file/17A71D28-8DF5-4736-AB53-2F404BA21B21?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=docx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2F2020%20Spring%20local%20experience%20research%2F2020.04.27%20-%20Interview%20protocol%20for%20executable%20users.docx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒
 
 In our interview protocol, we asked about their work, and then walked through two prototypes:
 
-* A [Section 3 Excel spreadsheet prototype](https://trello.com/c/HoZFbw44/258-test-out-the-section-3-xls-template-and-python-converter-script) for entering and submitting data via excel.
+* A [Section 3 Excel spreadsheet prototype](https://teams.microsoft.com/l/file/972DF490-7C3B-49F1-B086-890C4F8B0E6C?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=xlsx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2F2020%20Spring%20local%20experience%20research%2FExcel%20templates%20to%20test%2FFTANF%20Section%203.xlsx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒 for entering and submitting data via excel.
 * An [error page mock up based off the current web-based prototype](https://gsa.invisionapp.com/share/Y5WTQ1XK947#/413210493_tdrs2--section-1-w-errors)
 
 One challenge to note is the tools and concepts in this space go by many names, and names often collide. We used [screenshots of past TDRS tools](https://gsa.invisionapp.com/share/Z4WU7KJAGXM#/screens/412744738_Legacy-Screenshots) to help guide conversation. Here’s how we defined certain terms and the other names they can go by:
@@ -223,7 +223,7 @@ Data submitters often need to verify the status of their transmission, but aren�
 OFA regional program specialists also need this information to help their grantees. As one regional program specialist said: 
 * “I can’t tell what they submit... Before I didn’t have any idea if they submitted unless [OFA data team member] said there was a problem... Now, when they submit data, they have to send a screenshot to me and [OFA data team members] to show they submitted.”
 
-Confirmation emails are (sometimes) sent by the current system, but not consistently. [One participant outlined the information they felt was missing from these emails](https://docs.google.com/document/d/161fhHr9y5LenRw-U9lxJgBH_WA2EWnu89S3P3LaIoxY/edit), including: 
+Confirmation emails are (sometimes) sent by the current system, but not consistently. [One participant outlined the information they felt was missing from these emails](https://teams.microsoft.com/l/file/A28971F9-2CD3-4B78-9037-3C4CF6340E2A?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=docx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2F2020%20Spring%20local%20experience%20research%2FSTT%20artifacts%2FUltramarine_%20Post%20interview%20feedback%20email%20to%20research%20team.docx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒, including: 
 * An easy way to know which accepted and for which calendar quarter. This is currently stated in the body of the email, rather than the subject.
 * The date the file was transmitted to ACF. Currently the email reports when the file was accepted into ACF’s database.
 * A way to see what data was accepted to the system
