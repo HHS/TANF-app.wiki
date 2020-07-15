@@ -13,17 +13,17 @@ We’ve worked with a few partners to recruit users for research:
 
 
 ## Ethics and privacy
-Building trust with participants is essential to having honest conversations. We follow the guidelines in this [“Ethics and privacy in user research presentation”](https://docs.google.com/presentation/d/1YYjPkqGsymuSXs5011lEAbj3zxt4BYlM_q4d4loSXgg/edit#slide=id.g739b579cf3_0_0) during research.
+Building trust with participants is essential to having honest conversations. We follow the guidelines in this [“Ethics and privacy in user research presentation”](https://teams.microsoft.com/l/file/E4046248-0FE8-4829-94B8-B1B931D937E1?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=pptx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2FEthics%20and%20Privacy%20in%20user%20research.pptx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒 during research.
 
 Here are some additional actions we’ve taken on this project.
 
-* New members of the research team review the [ethics and privacy in user research presentation](https://docs.google.com/presentation/d/1YYjPkqGsymuSXs5011lEAbj3zxt4BYlM_q4d4loSXgg/edit#slide=id.g739b579cf3_0_0).
+* New members of the research team review the [ethics and privacy in user research presentation](https://teams.microsoft.com/l/file/E4046248-0FE8-4829-94B8-B1B931D937E1?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=pptx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2FEthics%20and%20Privacy%20in%20user%20research.pptx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒.
 * Stakeholders invited to observe interviews are informed ahead of time that interviews are confidential and should not affect interactions between STTs and OFA.
 
 **Resources**
-* [Ethics and privacy in user research](https://docs.google.com/presentation/d/1YYjPkqGsymuSXs5011lEAbj3zxt4BYlM_q4d4loSXgg/edit#slide=id.g739b579cf3_0_0)
+* [Ethics and privacy in user research](https://teams.microsoft.com/l/file/E4046248-0FE8-4829-94B8-B1B931D937E1?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=pptx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2FEthics%20and%20Privacy%20in%20user%20research.pptx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒
 * [18F UX Guide: Privacy](https://github.com/18F/ux-guide/blob/master/_pages/research/privacy.md)
-* [Participant agreement](https://docs.google.com/document/d/1JyXHC_bod0YA-bx53XNBOd2N0jEcIPlP0BEQ8t5CGq8/edit#)
+* [Participant agreement](https://teams.microsoft.com/l/file/BB106706-B51F-49FE-BD06-3E379C45F8E0?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=docx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FUser%20research%2F2020%20Spring%20local%20experience%20research%2FVerbal%20design%20research%20participant%20agreement.docx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)🔒
 
 ## Conducting research
 ### Who is involved
@@ -58,4 +58,4 @@ It’s been difficult to observe how STTs use existing and past tools for a few 
 * Some tools, like the TDRS extranet, are no longer available.
 * The fTANF.exe application only works on older versions of Windows.
 
-[Information on existing tools and reports are stored on Google Drive](https://drive.google.com/drive/folders/1g-JAG2ziw5kOD4nyv8idq2AlKHtvnwXF).
+[Information on existing tools and reports are stored on Teams](https://teams.microsoft.com/_#/files/General?threadId=19%3Af769bbcb029f4f02b55ae7fad90e310d%40thread.skype&ctx=channel&context=Legacy%2520System)🔒.
