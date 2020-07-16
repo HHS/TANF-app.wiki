@@ -157,7 +157,7 @@ For the people we spoke to, TANF data reporting isn’t  directly migrating data
 
 * “They are required to work and income is not included [in the excel sheet provided by the programmer] so they need to have an income sheet..It does not appear since getting our new system...It takes a few days to look at the income and SSI information to help me. Other people help get that information too.” 
 * The participant describes what they have to update in fTANF after importing their file from the case management system. The participant mentions that education is always wrong because it isn't collected. 
-* Participant describes the progress of collecting data for the Section 3 aggregate report. They have an Excel workbook with 20-25 sheets where they collect data from 3-4 sources (ex: birth data). Data is provided by research specialists, and takes about two weeks to collect. The participant then imports the data for submission. 
+* Participant describes the progress of collecting data from counties for the Section 3 aggregate report. They have an Excel workbook with 20-25 sheets where they collect data from 3-4 sources (ex: birth data). Data is provided by research specialists, and takes about two weeks to collect. The participant then imports the data for submission. 
 
 **Project impacts**
 * Consider how manual data entry and correction will be supported in a new system.
