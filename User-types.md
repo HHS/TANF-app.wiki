@@ -4,7 +4,7 @@
 
 The initial TDRS personas we've identified are outlined below. 
 
-More detail about each group's goals, tools, responsibilities, and pain points can be found in our [working personas mural](https://app.mural.co/t/gsa6/m/gsa6/1592254280716/2ae8293a3233a95941d548cda4f373faab96b40b).
+More detail about each group's goals, tools, responsibilities, and pain points can be found in our [working personas mural](https://app.mural.co/t/officeoffamilyassistance2744/m/gsa6/1592254280716/2ae8293a3233a95941d548cda4f373faab96b40b).
 
 We expect that there will be a couple hundred users who interact with the TDRS system, and it will be a mix of STT and OFA staff.
 
