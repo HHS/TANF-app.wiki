@@ -1,6 +1,5 @@
 ## Primary Product Team
 * Lauren Frohlich, OFA, product owner
-* Thomas Tran, OFA, data analysis subject matter expert
 * Selena Juneau-Vogel, 18F, team lead & product management consultant
 * Laura Gerhardt, 18F, consulting engineer
 * Christine Bath, 18F, user research + design consultant
@@ -14,6 +13,7 @@
 * Dimitri Knapp, Raft, visual designer
 
 ## Project Supporters
+* Thomas Tran, OFA, data analysis subject matter expert
 * Yun Song, OFA, data analysis subject matter expert
 * Alexandra Pennington, OFA (on contract from MDRC),  data analysis subject matter expert
 * Susan Golonka, OFA, project executive sponsor
