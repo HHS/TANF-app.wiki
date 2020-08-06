@@ -19,6 +19,7 @@
 - First line COR to respond to performance issues 
 - Initiate exercising of option periods
 - Secure funding for additional work or exercising options
+- Contractor employee onboarding and offboarding duties (with the Product Owner)
 
 
 ### 18F COR
