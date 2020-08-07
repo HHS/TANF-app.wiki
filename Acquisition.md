@@ -13,13 +13,11 @@
 - Inspect deliverables against QASP (with the Product Owner and Tech Lead)
 - Monitor contractor performance (with the Product Owner and Tech Lead)
 - Review invoices (with the Product Owner and Tech Lead)
-- Coordinate IDs, system access, background checks, etc. (with the Product Owner)
 - Main contributor to the annual contractor performance assessment (with input from the Product Owner)
 - Record all actions taken as COR
 - First line COR to respond to performance issues 
 - Initiate exercising of option periods
 - Secure funding for additional work or exercising options
-- Contractor employee onboarding and offboarding duties (with the Product Owner)
 
 
 ### 18F COR
