@@ -59,3 +59,11 @@ It’s been difficult to observe how STTs use existing and past tools for a few 
 * The fTANF.exe application only works on older versions of Windows.
 
 [Information on existing tools and reports are stored on Teams](https://teams.microsoft.com/_#/files/General?threadId=19%3Af769bbcb029f4f02b55ae7fad90e310d%40thread.skype&ctx=channel&context=Legacy%2520System)🔒.
+
+**Resources**
+* [18F UX Guide, Designing your research sessions](https://ux-guide.18f.gov/research/do/#designing-your-research-sessions)
+* [18F UX Guide, Sample interview script](https://github.com/18F/ux-guide/blob/master/_pages/resources/interview-guide.md)
+* [18F UX Guide, Usability test heuristics](https://github.com/18F/ux-guide/blob/master/_pages/resources/usability-test-quality.md)
+* Writing good interview questions
+  * [Canadian Digital Service, A guide to research interviewing](https://digital.canada.ca/tools-and-resources/guide-interviewing/)
+  * [18F, Build empathy with stakeholder interviews, part 1: Preparation](https://18f.gsa.gov/2016/06/20/build-empathy-with-stakeholder-interviews-part-1-preparation/)
