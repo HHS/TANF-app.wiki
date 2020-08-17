@@ -10,7 +10,7 @@ The data is then uploaded using secure file transfer protocol (SFTP) into a syst
 
 The database currently is around 50GB in size, though most of it is historical data which will not need to be migrated. Most of the tables contain between 700,000 to 1,300,000 rows and most of the data is stored in seven tables. These tables are renamed periodically so there is a historical record. Access to this data is extremely limited, both because the data is sensitive (contains personally identifiable information or PII) and because managing access to these aging systems is difficult.
 
-We've outlined what we've observed from user research about how data is prepared and submitted in this **[process map](https://app.mural.co/t/gsa6/m/gsa6/1593114727729/906879aaeb5467c27f0ae3dfbcf5fcfd9cf8ca89)**, which includes details on: 
+We've outlined what we've observed from user research about how data is prepared and submitted in this **[process map](https://app.mural.co/t/officeoffamilyassistance2744/m/gsa6/1593114727729/906879aaeb5467c27f0ae3dfbcf5fcfd9cf8ca89)**, which includes details on: 
  * The kinds of data STT can submit
  * Tools STT use to prepare data files (fTANF, extranet, etc)
  * Resources OFA provides to STT on how to prepare and validate their files
@@ -93,7 +93,7 @@ If sending sample data, a report on the stratum totals for SSP-MOE reporting.
 
 ## Additional resources:
 * [Instructions and form templates for all sections](https://www.acf.hhs.gov/ofa/resource/policy/pi-ofa/2008/200809/tanf-acf-pi-2008-07)
-* [Legacy screenshots are in the process map](https://app.mural.co/t/gsa6/m/gsa6/1593114727729/906879aaeb5467c27f0ae3dfbcf5fcfd9cf8ca89)
+* [Legacy screenshots are in the process map](https://app.mural.co/t/officeoffamilyassistance2744/m/gsa6/1593114727729/906879aaeb5467c27f0ae3dfbcf5fcfd9cf8ca89)
 * [More about TDRS users](https://github.com/HHS/TANF-app/wiki/User-types)
 * [Tribal TANF Data Coding Instructions](https://www.acf.hhs.gov/ofa/resource/tribal-tanf-data-coding-instructions)
 
