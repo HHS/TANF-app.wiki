@@ -50,6 +50,8 @@ overseas depending on the agency.
 
 **US Department of Health & Human Services (HHS)** - A Cabinet-level federal department whose mission it is to enhance and protect the health and well-being of all Americans. The Administration of Children and Families is a part.
 
+**Work Breakdown Structure (WBS)** -  A document OCIO wants
+
 **Work Verification Plan** - STTs submit [Work Verification plans](https://www.acf.hhs.gov/ofa/resource/data-reports/verification/work-verification-plan-guide) to HHS that detail how they track work in their locality and how they process this information.
 
 
