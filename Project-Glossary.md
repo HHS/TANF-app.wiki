@@ -14,6 +14,8 @@ overseas depending on the agency.
 
 **Contracting Officer's Representative (COR)** - Contracting officer representative is a federal employee designated in writing by a contracting officer to act as the contracting officer’s representative in monitoring and administering specified aspects of contractor performance after award of a contract or order. This project has two CORs--one from OFA and one from GSA. Breakdown of our [COR's responsibilities](https://github.com/HHS/TANF-app/wiki/Acquisition). 
 
+**Cross-functional Team (CFT)** - Group including OCIO representatives, product owner, and COR.
+
 **Data reports** - aka "Section 1/2/3/4 data" these terms refer to the type of data STTs submit to OFA. There are four types of data reports that STTs can submit. When sending universal data, STTs submit Section 1, 2, and 3 data reports based on the entire case load. When sending sampled data, states and territories submit Section 1 and 2 data reports based on sampled cases, Section 3 based on the entire case load, and Section 4 to report the stratum counts. About half of states and territories submit sampled data. OFA staff typically refer to specific data reports by their section number (Section 1, Section 3), while some STTs often use other terms (Disagg, actives, negatives).
 
 **Extranet** - aka "TDRS Extranet" was a website where STTs could submit Section 3 aggregate data and Section 4 stratum reports through a web form. The TDRS extranet also allowed STTs and regional program specialists to view the data that had been accepted into the OFA system. The extranet is no longer available.
@@ -33,6 +35,8 @@ overseas depending on the agency.
 **Office of Family Assistance (OFA)** - An office within ACF that administers key federal grant programs, including Temporary Assistance for Needy Families (TANF), Tribal programs, Healthy Marriage and Responsible Fatherhood, and Health Profession Opportunity Grants.
 
 **Office of Planning, Research, and Evaluation (OPRE)** - An ACF office that focuses on increasing the quality, usefulness, sharing, and analysis of data to improve ACF programs and program participants’ outcomes. Sibling to OFA.
+
+**PIR** - 
 
 **Sample data** -
 
