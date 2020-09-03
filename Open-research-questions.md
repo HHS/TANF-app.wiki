@@ -20,6 +20,7 @@ This is a place to document questions for future research.
   * Is it different from other tribal data preppers? 
   * How do 477 tribes navigate quarterly TANF reporting?
 * Do all tribes submit a flat file? Or do they ever send in other data formats?
+> from conversation with OFA, this is always a flat file.
 * We have a theory that some tribes relied on fTANF to store case management data. Is that true and, if so, how did they use this tool to manage that data?
 
 ## Reports and feedback
@@ -28,3 +29,4 @@ This is a place to document questions for future research.
 ## Data validation
 * What validation checks should the new system include? [The current validation rules](https://github.com/HHS/TANF-app/wiki/Technical-considerations#known-data-validation-constraints) still let errors into the system, so we'll need to define what validation logic is needed. 
 * How do OFA analysts check data files for errors? Are they manually reviewing or do they have scripts they use?
+> From OFA research, there are a mix of scripts and manual queries that are run to check data files and submission status
