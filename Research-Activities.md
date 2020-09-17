@@ -50,7 +50,7 @@ We wanted to capture the OFA data team's ideas about what a future TDRS could lo
 * Asked each team member to spend 5 minutes sketching out their ideas, and then walking the group through them
 
 ## Findings
-[Design studio mural](https://app.mural.co/t/gsa6/m/gsa6/1584630282345/3231f53b89fe9cfb67b89aab9f3bde4c32676e81)
+[Design studio mural](https://app.mural.co/t/officeoffamilyassistance2744/m/gsa6/1585075302847/de1a9c20cd83c7f67c621694a736ba788eda5a97)
 
 Insights included:
 * We discussed how information flows between data layouts and how a future system could help check data across sections and perhaps even help populate data. 
