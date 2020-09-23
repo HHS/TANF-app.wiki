@@ -1,3 +1,55 @@
+# 2020 Summer - Understanding OFA's experience
+## What we wanted to learn  
+
+### Goals 
+
+We wanted to… 
+* Determine OFA's view of “Best Practices” regarding TANF report submission from STTs.  
+* Identify which errors and / or omissions most frequently lead to resubmission / manual data correction efforts.   
+* Evaluate usability of core Admin UI tasks 
+
+### Expected outcomes   
+
+We expected to learn:   
+* Best practices from OFA’s perspectives for TANF report creation and submission.    
+* Understand data points that cause poor data quality and how they mitigate that through resubmission.   
+* From the OFA’s perspective, determine STTs pain points and frustrations when creating and resubmitting TANF reports   
+* Admin user interface meets expectations 
+
+## Who we talked to  
+
+We wanted to talk to OFA analysts who had well-rounded experience with and exposure to a variety of administrative tasks and data submission scenarios. Specifically, we worked with the TDP Product Manager to recruit members of the OFA data team who…  
+
+* Could authoritatively speak to the process of receiving TANF data submissions from STTs. 
+* Work regularly with STTs to resubmit TANF data as a result of data errors and quality issues. 
+* Had experience with territories and tribes in addition to states.   
+
+## What we did  
+
+### Interviews 
+
+We conducted 3, 90-minute remote interviews with OFA Analysts  
+
+* The first 60-70 mins was used as a Q&A.  
+* The remaining time was used for concept testing with initial admin UI mockups.   
+* 2 of the three interviews were recorded to fill out notes. (NOTE: the participants had the opportunity to opt out of recording the sessions).  
+* The recordings were password protected then made available to the user research team to augment notes.  
+* As soon as notes were augmented, the videos were deleted.  
+
+
+### OFA synthesis workshop 
+
+After drafting a top-level synthesis of our observations, we conducted a workshop with the members of the team who participated in the interviews to expand on the top-level synthesis, co-create insights based on the observations and brainstorm project impacts.  
+
+### Artifacts  
+* [Full research plan](https://teams.microsoft.com/_?tenantId=d58addea-5053-4a80-8499-ba4d944910df#/docx/viewer/teams/https:~2F~2Fhhsgov.sharepoint.com~2Fsites~2FTANFDataPortalOFA-UserResearch~2FShared%20Documents~2FUser%20Research~2FOFA%20Research%20August%202020~2FUser%20Research%20Plan%20-%20OFA_08112020.docx?threadId=19:3bb622256c0b4792976dc5f1f4654fca@thread.skype&baseUrl=https:~2F~2Fhhsgov.sharepoint.com~2Fsites~2FTANFDataPortalOFA-UserResearch&fileId=FEC8A4B5-FB35-44EC-BB38-C47D8D8363BE&viewerAction=view)
+* [Conversation guide](https://teams.microsoft.com/_?tenantId=d58addea-5053-4a80-8499-ba4d944910df#/docx/viewer/teams/https:~2F~2Fhhsgov.sharepoint.com~2Fsites~2FTANFDataPortalOFA-UserResearch~2FShared%20Documents~2FUser%20Research~2FOFA%20Research%20August%202020~2FConveration%20Guide%20-%20OFA%20Research%20-%20August%202020_08112020.docx?threadId=19:3bb622256c0b4792976dc5f1f4654fca@thread.skype&baseUrl=https:~2F~2Fhhsgov.sharepoint.com~2Fsites~2FTANFDataPortalOFA-UserResearch&fileId=30B38ABF-85AB-451E-8B2C-A066DBA115C8&viewerAction=view)
+* [The conceptual prototype of the admin UI](https://www.figma.com/proto/ZNIJCT6ah2jMCZWlVMrlGX/Admin-Filter-Prototype?node-id=1%3A255&scaling=min-zoom)  
+* [The output of the synthesis workshop](https://teams.microsoft.com/_?tenantId=d58addea-5053-4a80-8499-ba4d944910df#/pdf/viewer/teams/https:~2F~2Fhhsgov.sharepoint.com~2Fsites~2FTANFDataPortalOFA-UserResearch~2FShared%20Documents~2FUser%20Research~2FOFA%20Research%20August%202020~2F%23113%20Synthesis%20Workshop%20Output.pdf?threadId=19:3bb622256c0b4792976dc5f1f4654fca@thread.skype&baseUrl=https:~2F~2Fhhsgov.sharepoint.com~2Fsites~2FTANFDataPortalOFA-UserResearch&fileId=C3F06956-BD67-4067-A369-1AC9DD837E11&viewerAction=view)
+
+## Findings
+[See the full findings report](https://teams.microsoft.com/l/file/588709DE-FE1F-49E5-8D52-CBC6E25FA9CD?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=docx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA-UserResearch%2FShared%20Documents%2FUser%20Research%2FOFA%20Research%20August%202020%2F%23113%20-%20OFA%20Interviews%20Synthesis.docx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA-UserResearch&serviceName=teams&threadId=19:3bb622256c0b4792976dc5f1f4654fca@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287)
+
 # 2020 Spring - Digging into the local experience
 ## Approach
 Our next round of research centered on getting a more detailed understanding of what STTs’ staff experience when submitting TANF data to OFA and exploring their use of sunsetted legacy tools (the fTANF.exe application and the TDRS Extranet).
