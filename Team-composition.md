@@ -27,6 +27,7 @@
 ## Compliance, Governance, Security
 * Penyin Asare, ACF OCIO, ISSO
 * Tijan Drammeh, ACF OCIO, ATO facilitator
+* Audrey Story, OCIO, 
 
 
 ## Contract Support
