@@ -1,14 +1,14 @@
 ## Primary Product Team
-OFA
+**OFA**
 * Lauren Frohlich, OFA, product owner
 
-18F
+**18F**
 * Ryan Ahearn, 18F, compliance consultant
 * Christine Bath, 18F, user research + design consultant
 * Selena Juneau-Vogel, 18F, team lead & product management consultant
 * Alex Soble, 18F, consulting engineer
 
-Raft
+**Raft**
 * Patrick Asata, Raft, tech lead
 * Matthew Doty, Raft, user researcher
 * Spencer Hilvitz, Raft frontend engineer
@@ -18,12 +18,12 @@ Raft
 * Carlton Smith, Raft, backend engineer 
 
 ## Subject Matter Experts
-OFA Data Team
+**OFA Data Team**
 * Alexandra Pennington, OFA (on contract from MDRC), data analysis subject matter expert
 * Yun Song, OFA, data analysis subject matter expert
 * Thomas Tran, OFA, data analysis subject matter expert
 
-Other Teams
+**Other Teams**
 * Denise Edwards, OFA, tribal TANF subject matter expert
 * Stan Koutstaal, OFA, regional offices and tribal TANF liaison 
 * Kathleen Moore, OPRE, data analysis subject matter expert
