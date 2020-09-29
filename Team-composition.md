@@ -34,9 +34,9 @@ Other Teams
 
 ## ACF OCIO 
 (compliance, governance, security)
-* Penyin Asare, ISSO
+* Penyin Asare, Information System Security Officer (ISSO)
 * Tijan Drammeh, Information System Security Manager (ISSM)
-* Audrey Story, 
+* Audrey Story, OCIO, Director Portfolio Management and Governance Division
 * Patrick Vogel, Information System Security Engineer (ISSE)
 
 ## Contract Support
