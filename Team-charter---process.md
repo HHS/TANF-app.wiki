@@ -1,0 +1,2 @@
+## Team Charter
+* The [Team Charter](https://teams.microsoft.com/l/file/A7F48EDC-8E8E-45F7-AAE8-57AD4E9C3C57?tenantId=d58addea-5053-4a80-8499-ba4d944910df&fileType=docx&objectUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA%2FShared%20Documents%2FGeneral%2FAdmin%2FTeam%20Charter%20and%20Norms.docx&baseUrl=https%3A%2F%2Fhhsgov.sharepoint.com%2Fsites%2FTANFDataPortalOFA&serviceName=teams&threadId=19:f769bbcb029f4f02b55ae7fad90e310d@thread.skype&groupId=41f194a6-c1d3-4680-933e-c8ee7d17e287) currently lives on MS Teams. Ask Lauren for an invitation to access. 
