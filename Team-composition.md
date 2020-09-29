@@ -14,9 +14,12 @@
 * Carlton Smith, Raft, backend engineer 
 
 ## Subject Matter Experts
-* Thomas Tran, OFA, data analysis subject matter expert
+OFA Data Team
+* Alexandra Pennington, OFA (on contract from MDRC), data analysis subject matter expert
 * Yun Song, OFA, data analysis subject matter expert
-* Alexandra Pennington, OFA (on contract from MDRC),  data analysis subject matter expert
+* Thomas Tran, OFA, data analysis subject matter expert
+
+Other Teams
 * Denise Edwards, OFA, tribal TANF subject matter expert
 * Stan Koutstaal, OFA, regional offices and tribal TANF liaison 
 * Kathleen Moore, OPRE, data analysis subject matter expert
@@ -33,11 +36,11 @@
 * Patrick Vogel, Information System Security Engineer (ISSE)
 
 ## Contract Support
-* Miatta Myers, 18F, acquisition consultant
 * Brian Burns, GSA/18F, contracting officer
-* Dvora Wilensky, OFA, project COR
+* Miatta Myers, 18F, acquisition consultant
 * Robert Jolly, 18F, COR
 * Christine So, Raft, contract support
+* Dvora Wilensky, OFA, project COR
 
 ## Past Product Team Members 
 (most recent first)
