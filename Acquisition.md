@@ -1,3 +1,6 @@
+## Final RFQ and Vendor Contract
+* [See it on 18F repo](https://github.com/18F/tdrs-app-rfq/blob/main/Final-RFQ/FINAL-TDRS-software-development-RFQ.md)
+
 ## Our Vendor Acquisition Process
 1. Conducted user research and discovery 
 2. Created a [draft RFQ](https://github.com/18F/tdrs-app-rfq/tree/main/Draft-RFQ) and shared publicly for comments from interested vendors
