@@ -12,21 +12,27 @@
 * Miles Reiter, Raft, user researcher 
 * Carlton Smith, Raft, backend engineer 
 
-
-
-## Project Supporters
+## Subject Matter Experts
 * Thomas Tran, OFA, data analysis subject matter expert
 * Yun Song, OFA, data analysis subject matter expert
 * Alexandra Pennington, OFA (on contract from MDRC),  data analysis subject matter expert
-* Susan Golonka, OFA, project executive sponsor
-* Deborah List, OFA, project sponsor
-* Dvora Wilensky, OFA, project COR
 * Denise Edwards, OFA, tribal TANF subject matter expert
 * Stan Koutstaal, OFA, regional offices and tribal TANF liaison 
 * Kathleen Moore, OPRE, data analysis subject matter expert
-* Tijan Drammeh - ACF OCIO, ATO facilitator
+
+## Executive Support
+* Susan Golonka, OFA, project executive sponsor
+* Deborah List, OFA, project sponsor
+
+## Compliance, Governance, Security
+* Penyin Asare, ACF OCIO, ISSO
+* Tijan Drammeh, ACF OCIO, ATO facilitator
+
+
+## Contract Support
 * Miatta Myers, 18F, acquisition consultant
 * Brian Burns, GSA/18F, contracting officer
+* Dvora Wilensky, OFA, project COR
 * Robert Jolly, 18F, COR
 * Christine So, Raft, contract support
 
