@@ -30,10 +30,8 @@
 * Robert Jolly, 18F, COR
 * Christine So, Raft, contract support
 
-##Past Product Team Members 
-
+## Past Product Team Members 
 (most recent first)
-
 * Laura Gerhardt, 18F, consulting engineer
 * Adam Caron, Raft, frontend engineer
 * Ryan Hunter, Raft, content designer
