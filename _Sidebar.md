@@ -29,8 +29,7 @@
 
 # How we work
 * [Team composition](https://github.com/HHS/TANF-app/wiki/team-composition)
-* [Workflows and processes](https://github.com/HHS/TANF-app/wiki/workflow-processes)
-* [Communication norms](https://github.com/HHS/TANF-app/wiki/Communication-norms)
+* [Team charter + process](https://github.com/HHS/TANF-app/wiki/workflow-processes)
 * [Quality expectations](https://github.com/HHS/TANF-app/wiki/Quality-expectations)
 * [Acquisition](https://github.com/HHS/TANF-app/wiki/Acquisition)
 * [Vendor kick-off week](https://github.com/HHS/TANF-app/wiki/Vendor-Kick-Off-Week)
