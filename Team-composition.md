@@ -1,6 +1,5 @@
 ## Primary Product Team
 
-OFA
 * Lauren Frohlich, OFA, product owner
 * Ryan Ahearn, 18F, compliance consultant
 * Christine Bath, 18F, user research + design consultant
@@ -26,11 +25,12 @@ OFA
 * Susan Golonka, OFA, project executive sponsor
 * Deborah List, OFA, project sponsor
 
-## Compliance, Governance, Security
-* Penyin Asare, ACF OCIO, ISSO
-* Tijan Drammeh, ACF OCIO, ATO facilitator
-* Audrey Story, OCIO, 
-
+## ACF OCIO 
+(compliance, governance, security)
+* Penyin Asare, ISSO
+* Tijan Drammeh, Information System Security Manager (ISSM)
+* Audrey Story, 
+* Patrick Vogel, Information System Security Engineer (ISSE)
 
 ## Contract Support
 * Miatta Myers, 18F, acquisition consultant
