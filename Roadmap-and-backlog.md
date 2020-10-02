@@ -1,5 +1,5 @@
 ## Product Roadmap
-Our roadmap prioritizes represents our latest thinking about the order in which we’ll tackle the various pieces of the overarching problem. 
+Our [roadmap](https://app.mural.co/t/officeoffamilyassistance2744/m/gsa6/1592336604317/61159efd030645a74c267130ea19b2083f87dd09) prioritizes represents our latest thinking about the order in which we’ll tackle the various pieces of the overarching problem. 
 
 **_This roadmap is not a promise. The order of these items is likely to change as we discuss options and learn more._**
 
@@ -15,8 +15,6 @@ Right now, we think the best place to start is just getting getting quality data
 8. Grantees can officially submit a file to OFA
 9. User can manually enter data
 10. Grantees can easily resubmit data
-
-The [Roadmap Mural](https://app.mural.co/t/officeoffamilyassistance2744/m/gsa6/1592336604317/61159efd030645a74c267130ea19b2083f87dd09) has goals, epics, user stories, insights from user research, and open questions. 
 
 ## Backlog
 The backlog can be found in the [raft-tech fork of the TANF-app GitHub public repository](https://github.com/raft-tech/TANF-app/issues). 
