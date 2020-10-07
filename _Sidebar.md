@@ -25,7 +25,7 @@
 * [Technical infrastructure](https://github.com/HHS/TANF-app/wiki/Technical-considerations)
 
 # Design
-* [Design](https://github.com/HHS/TANF-app/wiki/Design)
+* [Design Guide](https://github.com/HHS/TANF-app/wiki/Design-Guide)
 
 # How we work
 * [Team composition](https://github.com/HHS/TANF-app/wiki/team-composition)
