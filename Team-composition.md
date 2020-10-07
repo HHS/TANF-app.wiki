@@ -4,8 +4,6 @@
 
 **18F**
 * Ryan Ahearn, 18F, compliance consultant
-* Christine Bath, 18F, user research + design consultant
-* Selena Juneau-Vogel, 18F, team lead & product management consultant
 * Alex Soble, 18F, consulting engineer
 
 **Raft**
@@ -47,6 +45,8 @@
 
 ## Past Product Team Members 
 (most recent first)
+* Selena Juneau-Vogel, 18F, team lead & product management consultant
+* Christine Bath, 18F, user research + design consultant
 * Laura Gerhardt, 18F, consulting engineer
 * Adam Caron, Raft, frontend engineer
 * Ryan Hunter, Raft, content designer
