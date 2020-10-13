@@ -26,6 +26,7 @@
 
 # Design
 * [Design Guide](https://github.com/HHS/TANF-app/wiki/Design-Guide)
+* [Design principles](https://github.com/HHS/TANF-app/wiki/Design-principles)
 
 # How we work
 * [Team composition](https://github.com/HHS/TANF-app/wiki/team-composition)
