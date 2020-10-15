@@ -22,6 +22,11 @@ This project directly touches on very sensitive topics, including societal inequ
 ### Secure and protect TANF recipients' privacy.
 The data in TDRS is incredibly sensitive. We are responsible for protecting that data and the privacy rights of recipients throughout data transmission, storage, and analysis. A secure, privacy-centered system is essential for TDRS.
 
+#### How we can support this
+* Prioritize securing data in roadmap decisions
+* Protect PII in our prototyping and research work
+* Ask: Why do we need this data? Will it be used?
+
 ### Build for sustainability and adaptability
 We need a stable, reliable TDRS that OFA can maintain and that supports OFA, STTs, and researchers in their work for years to come. To be sustainable, TDRS needs to be able to adapt to policy changes, diversity within the STT experience and evolving technology standards.
 
